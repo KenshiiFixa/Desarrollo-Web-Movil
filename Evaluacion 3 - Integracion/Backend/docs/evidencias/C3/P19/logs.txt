@@ -1,33 +1,33 @@
-inventory-1  | [inventory] req=c535a5d63aab secreto de gateway verificado con el de Vault: OK, se permite la llamada
-inventory-1  | [inventory] req=c535a5d63aab MongoDB: consulta inventory.productos (filtro: activo) -> 8 documentos
-inventory-1  | [inventory] req=c535a5d63aab GET /products -> 200 (3 ms)
-clients-1    | [clients] req=06e3464d1b2f secreto de gateway verificado con el de Vault: OK, se permite la llamada
-clients-1    | [clients] req=06e3464d1b2f MongoDB: lee clients.clientes del usuario de la sesion (USR-003)
-clients-1    | [clients] req=06e3464d1b2f GET /clients/me -> 200 (2 ms)
-auth-1       | [auth] req=97d3dddd26be secreto de gateway verificado con el de Vault: OK, se permite la llamada
-auth-1       | [auth] req=97d3dddd26be login correcto: clave verificada (argon2id), sesion de USR-003 creada en auth.sesiones, rol=cliente, dura 15 min
-auth-1       | [auth] req=97d3dddd26be POST /login -> 200 (75 ms)
-auth-1       | [auth] req=06e3464d1b2f secreto de gateway verificado con el de Vault: OK, se permite la llamada
-auth-1       | [auth] req=06e3464d1b2f introspect: sesion valida en auth.sesiones, rol=cliente -> autenticado
-auth-1       | [auth] req=06e3464d1b2f POST /introspect -> 200 (2 ms)
-auth-1       | [auth] req=06292911e92e secreto de gateway verificado con el de Vault: OK, se permite la llamada
-auth-1       | [auth] req=06292911e92e introspect: sesion expirada (se borra de auth.sesiones) -> no autenticado
-auth-1       | [auth] req=06292911e92e POST /introspect -> 200 (3 ms)
-gateway-1    | [gateway] req=97d3dddd26be ruta S04: POST /auth/login -> auth (publica, origen http://localhost:8080)
-gateway-1    | [gateway] req=97d3dddd26be enrutando a auth POST /login con el secreto gateway->auth leido de Vault
-gateway-1    | [gateway] req=97d3dddd26be auth respondio 200
-gateway-1    | [gateway] req=97d3dddd26be POST /api/v1/auth/login -> 200 (79 ms)
-gateway-1    | [gateway] req=06e3464d1b2f ruta S06: GET /clients/me -> clients (requiere sesion, origen http://localhost:8080)
-gateway-1    | [gateway] req=06e3464d1b2f pidiendo validacion del token al Auth Service (POST /introspect)
-gateway-1    | [gateway] req=06e3464d1b2f Auth Service respondio: token valido, rol=cliente
-gateway-1    | [gateway] req=06e3464d1b2f enrutando a clients GET /clients/me con el secreto gateway->clients leido de Vault
-gateway-1    | [gateway] req=06e3464d1b2f clients respondio 200
-gateway-1    | [gateway] req=06e3464d1b2f GET /api/v1/clients/me -> 200 (13 ms)
-gateway-1    | [gateway] req=c535a5d63aab ruta S01: GET /products -> inventory (publica, origen http://localhost:8080)
-gateway-1    | [gateway] req=c535a5d63aab enrutando a inventory GET /products con el secreto gateway->inventory leido de Vault
-gateway-1    | [gateway] req=c535a5d63aab inventory respondio 200
-gateway-1    | [gateway] req=c535a5d63aab GET /api/v1/products -> 200 (10 ms)
-gateway-1    | [gateway] req=06292911e92e ruta S06: GET /clients/me -> clients (requiere sesion, origen http://localhost:8080)
-gateway-1    | [gateway] req=06292911e92e pidiendo validacion del token al Auth Service (POST /introspect)
-gateway-1    | [gateway] req=06292911e92e Auth Service respondio: token invalido o expirado -> 401
-gateway-1    | [gateway] req=06292911e92e GET /api/v1/clients/me -> 401 (7 ms)
+inventory-1  | [inventory] req=72f90f21831f secreto de gateway verificado con el de Vault: OK, se permite la llamada
+clients-1    | [clients] req=7e3583d851c6 secreto de gateway verificado con el de Vault: OK, se permite la llamada
+clients-1    | [clients] req=7e3583d851c6 MongoDB: lee clients.clientes del usuario de la sesion (USR-003)
+clients-1    | [clients] req=7e3583d851c6 GET /clients/me -> 200 (2 ms)
+inventory-1  | [inventory] req=72f90f21831f MongoDB: consulta inventory.productos (filtro: activo) -> 8 documentos
+inventory-1  | [inventory] req=72f90f21831f GET /products -> 200 (3 ms)
+auth-1       | [auth] req=8d7a799db9fe secreto de gateway verificado con el de Vault: OK, se permite la llamada
+gateway-1    | [gateway] req=8d7a799db9fe ruta S04: POST /auth/login -> auth (publica, origen http://localhost:8080)
+gateway-1    | [gateway] req=8d7a799db9fe enrutando a auth POST /login con el secreto gateway->auth leido de Vault
+gateway-1    | [gateway] req=8d7a799db9fe auth respondio 200
+gateway-1    | [gateway] req=8d7a799db9fe POST /api/v1/auth/login -> 200 (98 ms)
+gateway-1    | [gateway] req=7e3583d851c6 ruta S06: GET /clients/me -> clients (requiere sesion, origen http://localhost:8080)
+gateway-1    | [gateway] req=7e3583d851c6 pidiendo validacion del token al Auth Service (POST /introspect)
+gateway-1    | [gateway] req=7e3583d851c6 Auth Service respondio: token valido, rol=cliente
+gateway-1    | [gateway] req=7e3583d851c6 enrutando a clients GET /clients/me con el secreto gateway->clients leido de Vault
+gateway-1    | [gateway] req=7e3583d851c6 clients respondio 200
+auth-1       | [auth] req=8d7a799db9fe login correcto: clave verificada (argon2id), sesion de USR-003 creada en auth.sesiones, rol=cliente, dura 15 min
+gateway-1    | [gateway] req=7e3583d851c6 GET /api/v1/clients/me -> 200 (13 ms)
+gateway-1    | [gateway] req=72f90f21831f ruta S01: GET /products -> inventory (publica, origen http://localhost:8080)
+auth-1       | [auth] req=8d7a799db9fe POST /login -> 200 (92 ms)
+auth-1       | [auth] req=7e3583d851c6 secreto de gateway verificado con el de Vault: OK, se permite la llamada
+auth-1       | [auth] req=7e3583d851c6 introspect: sesion valida en auth.sesiones, rol=cliente -> autenticado
+gateway-1    | [gateway] req=72f90f21831f enrutando a inventory GET /products con el secreto gateway->inventory leido de Vault
+gateway-1    | [gateway] req=72f90f21831f inventory respondio 200
+auth-1       | [auth] req=7e3583d851c6 POST /introspect -> 200 (2 ms)
+gateway-1    | [gateway] req=72f90f21831f GET /api/v1/products -> 200 (8 ms)
+auth-1       | [auth] req=4669c3b98b8f secreto de gateway verificado con el de Vault: OK, se permite la llamada
+auth-1       | [auth] req=4669c3b98b8f introspect: sesion expirada (se borra de auth.sesiones) -> no autenticado
+auth-1       | [auth] req=4669c3b98b8f POST /introspect -> 200 (3 ms)
+gateway-1    | [gateway] req=4669c3b98b8f ruta S06: GET /clients/me -> clients (requiere sesion, origen http://localhost:8080)
+gateway-1    | [gateway] req=4669c3b98b8f pidiendo validacion del token al Auth Service (POST /introspect)
+gateway-1    | [gateway] req=4669c3b98b8f Auth Service respondio: token invalido o expirado -> 401
+gateway-1    | [gateway] req=4669c3b98b8f GET /api/v1/clients/me -> 401 (7 ms)

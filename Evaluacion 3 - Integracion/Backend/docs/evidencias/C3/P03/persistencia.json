@@ -1,16 +1,16 @@
 [
  {
   "descripcion": "Pedido en orders.pedidos",
-  "hora": "2026-11-28T17:44:01+00:00",
+  "hora": "2026-11-28T23:39:00-03:00",
   "servicio": "orders",
   "coleccion": "pedidos",
   "filtro": {
-   "_id": "ORD-752AD31F"
+   "_id": "ORD-2B1DC1A8"
   },
   "total": 1,
   "resultado": [
    {
-    "_id": "ORD-752AD31F",
+    "_id": "ORD-2B1DC1A8",
     "user_id": "USR-003",
     "estado": "PENDIENTE_PAGO",
     "tipo_entrega": "retiro",
@@ -34,7 +34,7 @@
  },
  {
   "descripcion": "Stock después del pedido",
-  "hora": "2026-11-28T17:44:05+00:00",
+  "hora": "2026-11-28T23:39:04-03:00",
   "servicio": "inventory",
   "coleccion": "productos",
   "filtro": {

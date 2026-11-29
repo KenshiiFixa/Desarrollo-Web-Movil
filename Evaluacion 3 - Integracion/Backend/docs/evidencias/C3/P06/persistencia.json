@@ -1,7 +1,7 @@
 [
  {
   "descripcion": "Stock de Cappuccino",
-  "hora": "2026-11-28T17:44:23+00:00",
+  "hora": "2026-11-28T23:39:25-03:00",
   "servicio": "inventory",
   "coleccion": "productos",
   "filtro": {

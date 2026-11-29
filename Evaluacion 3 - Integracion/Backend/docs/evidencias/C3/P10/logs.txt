@@ -1,102 +1,102 @@
-auth-1       | [auth] req=d34908779fad secreto de gateway verificado con el de Vault: OK, se permite la llamada
-auth-1       | [auth] req=d34908779fad introspect: sesion valida en auth.sesiones, rol=cliente -> autenticado
-auth-1       | [auth] req=d34908779fad POST /introspect -> 200 (2 ms)
-auth-1       | [auth] req=f9356b1b2e68 secreto de gateway verificado con el de Vault: OK, se permite la llamada
-auth-1       | [auth] req=f9356b1b2e68 introspect: sesion valida en auth.sesiones, rol=cliente -> autenticado
-auth-1       | [auth] req=f9356b1b2e68 POST /introspect -> 200 (3 ms)
-auth-1       | [auth] req=82a284b84dd3 secreto de gateway verificado con el de Vault: OK, se permite la llamada
-auth-1       | [auth] req=82a284b84dd3 introspect: sesion valida en auth.sesiones, rol=cliente -> autenticado
-auth-1       | [auth] req=82a284b84dd3 POST /introspect -> 200 (2 ms)
-auth-1       | [auth] req=8fe9999062c6 secreto de gateway verificado con el de Vault: OK, se permite la llamada
-auth-1       | [auth] req=8fe9999062c6 introspect: sesion valida en auth.sesiones, rol=cliente -> autenticado
-auth-1       | [auth] req=8fe9999062c6 POST /introspect -> 200 (2 ms)
-auth-1       | [auth] req=3948e4a1bf77 secreto de gateway verificado con el de Vault: OK, se permite la llamada
-auth-1       | [auth] req=3948e4a1bf77 introspect: sesion valida en auth.sesiones, rol=cliente -> autenticado
-auth-1       | [auth] req=3948e4a1bf77 POST /introspect -> 200 (3 ms)
-auth-1       | [auth] req=5a404330593f secreto de gateway verificado con el de Vault: OK, se permite la llamada
-auth-1       | [auth] req=5a404330593f introspect: sesion valida en auth.sesiones, rol=cliente -> autenticado
-auth-1       | [auth] req=5a404330593f POST /introspect -> 200 (2 ms)
-auth-1       | [auth] req=d56ce7bfb2d7 secreto de gateway verificado con el de Vault: OK, se permite la llamada
-auth-1       | [auth] req=d56ce7bfb2d7 introspect: sesion valida en auth.sesiones, rol=cliente -> autenticado
-auth-1       | [auth] req=d56ce7bfb2d7 POST /introspect -> 200 (2 ms)
-auth-1       | [auth] req=d57dacee907e secreto de gateway verificado con el de Vault: OK, se permite la llamada
-auth-1       | [auth] req=d57dacee907e introspect: sesion valida en auth.sesiones, rol=cliente -> autenticado
-auth-1       | [auth] req=d57dacee907e POST /introspect -> 200 (2 ms)
-gateway-1    | [gateway] req=d34908779fad ruta S11: GET /orders/ORD-724B33B7 -> orders (requiere sesion, origen http://localhost:8080)
-gateway-1    | [gateway] req=d34908779fad pidiendo validacion del token al Auth Service (POST /introspect)
-gateway-1    | [gateway] req=d34908779fad Auth Service respondio: token valido, rol=cliente
-gateway-1    | [gateway] req=d34908779fad enrutando a orders GET /orders/ORD-724B33B7 con el secreto gateway->orders leido de Vault
-gateway-1    | [gateway] req=d34908779fad orders respondio 200
-gateway-1    | [gateway] req=d34908779fad GET /api/v1/orders/ORD-724B33B7 -> 200 (11 ms)
-gateway-1    | [gateway] req=f9356b1b2e68 ruta S14: POST /payments -> payments (requiere sesion, origen http://localhost:8080)
-gateway-1    | [gateway] req=f9356b1b2e68 pidiendo validacion del token al Auth Service (POST /introspect)
-gateway-1    | [gateway] req=f9356b1b2e68 Auth Service respondio: token valido, rol=cliente
-gateway-1    | [gateway] req=f9356b1b2e68 enrutando a payments POST /payments con el secreto gateway->payments leido de Vault
-gateway-1    | [gateway] req=f9356b1b2e68 payments respondio 201
-gateway-1    | [gateway] req=f9356b1b2e68 POST /api/v1/payments -> 201 (33 ms)
-gateway-1    | [gateway] req=82a284b84dd3 ruta S16: POST /payments/PAY-9498AA1A/simular -> payments (requiere sesion, origen http://localhost:8080)
-gateway-1    | [gateway] req=82a284b84dd3 pidiendo validacion del token al Auth Service (POST /introspect)
-gateway-1    | [gateway] req=82a284b84dd3 Auth Service respondio: token valido, rol=cliente
-gateway-1    | [gateway] req=82a284b84dd3 enrutando a payments POST /payments/PAY-9498AA1A/simular con el secreto gateway->payments leido de Vault
-gateway-1    | [gateway] req=82a284b84dd3 payments respondio 202
-gateway-1    | [gateway] req=82a284b84dd3 POST /api/v1/payments/PAY-9498AA1A/simular -> 202 (32 ms)
-gateway-1    | [gateway] req=8fe9999062c6 ruta S11: GET /orders/ORD-724B33B7 -> orders (requiere sesion, origen http://localhost:8080)
-gateway-1    | [gateway] req=8fe9999062c6 pidiendo validacion del token al Auth Service (POST /introspect)
-gateway-1    | [gateway] req=8fe9999062c6 Auth Service respondio: token valido, rol=cliente
-gateway-1    | [gateway] req=8fe9999062c6 enrutando a orders GET /orders/ORD-724B33B7 con el secreto gateway->orders leido de Vault
-gateway-1    | [gateway] req=8fe9999062c6 orders respondio 200
-gateway-1    | [gateway] req=8fe9999062c6 GET /api/v1/orders/ORD-724B33B7 -> 200 (10 ms)
-gateway-1    | [gateway] req=3948e4a1bf77 ruta S14: POST /payments -> payments (requiere sesion, origen http://localhost:8080)
-gateway-1    | [gateway] req=3948e4a1bf77 pidiendo validacion del token al Auth Service (POST /introspect)
-gateway-1    | [gateway] req=3948e4a1bf77 Auth Service respondio: token valido, rol=cliente
-gateway-1    | [gateway] req=3948e4a1bf77 enrutando a payments POST /payments con el secreto gateway->payments leido de Vault
-gateway-1    | [gateway] req=3948e4a1bf77 payments respondio 201
-gateway-1    | [gateway] req=3948e4a1bf77 POST /api/v1/payments -> 201 (23 ms)
-gateway-1    | [gateway] req=5a404330593f ruta S16: POST /payments/PAY-0FC6AF95/simular -> payments (requiere sesion, origen http://localhost:8080)
-gateway-1    | [gateway] req=5a404330593f pidiendo validacion del token al Auth Service (POST /introspect)
-gateway-1    | [gateway] req=5a404330593f Auth Service respondio: token valido, rol=cliente
-gateway-1    | [gateway] req=5a404330593f enrutando a payments POST /payments/PAY-0FC6AF95/simular con el secreto gateway->payments leido de Vault
-gateway-1    | [gateway] req=5a404330593f payments respondio 202
-gateway-1    | [gateway] req=5a404330593f POST /api/v1/payments/PAY-0FC6AF95/simular -> 202 (62 ms)
-gateway-1    | [gateway] req=d56ce7bfb2d7 ruta S11: GET /orders/ORD-724B33B7 -> orders (requiere sesion, origen http://localhost:8080)
-gateway-1    | [gateway] req=d56ce7bfb2d7 pidiendo validacion del token al Auth Service (POST /introspect)
-gateway-1    | [gateway] req=d56ce7bfb2d7 Auth Service respondio: token valido, rol=cliente
-gateway-1    | [gateway] req=d56ce7bfb2d7 enrutando a orders GET /orders/ORD-724B33B7 con el secreto gateway->orders leido de Vault
-gateway-1    | [gateway] req=d56ce7bfb2d7 orders respondio 200
-gateway-1    | [gateway] req=d56ce7bfb2d7 GET /api/v1/orders/ORD-724B33B7 -> 200 (13 ms)
-gateway-1    | [gateway] req=d57dacee907e ruta S13: GET /orders/ORD-724B33B7/receipt -> orders (requiere sesion, origen http://localhost:8080)
-gateway-1    | [gateway] req=d57dacee907e pidiendo validacion del token al Auth Service (POST /introspect)
-gateway-1    | [gateway] req=d57dacee907e Auth Service respondio: token valido, rol=cliente
-gateway-1    | [gateway] req=d57dacee907e enrutando a orders GET /orders/ORD-724B33B7/receipt con el secreto gateway->orders leido de Vault
-gateway-1    | [gateway] req=d57dacee907e orders respondio 200
-gateway-1    | [gateway] req=d57dacee907e GET /api/v1/orders/ORD-724B33B7/receipt -> 200 (13 ms)
-proveedor-1  | [proveedor] req=f9356b1b2e68 secreto de payments verificado con el de Vault: OK, se permite la llamada
-proveedor-1  | [proveedor] req=f9356b1b2e68 POST /checkout -> 200 (1 ms)
-proveedor-1  | [proveedor] req=82a284b84dd3 secreto de payments verificado con el de Vault: OK, se permite la llamada
-proveedor-1  | [proveedor] req=82a284b84dd3 POST /checkout/chk_252795cf700fe9e6/pagar -> 200 (18 ms)
-proveedor-1  | [proveedor] req=3948e4a1bf77 secreto de payments verificado con el de Vault: OK, se permite la llamada
-proveedor-1  | [proveedor] req=3948e4a1bf77 POST /checkout -> 200 (1 ms)
-proveedor-1  | [proveedor] req=5a404330593f secreto de payments verificado con el de Vault: OK, se permite la llamada
-proveedor-1  | [proveedor] req=5a404330593f POST /checkout/chk_42ac5994bdb64bdc/pagar -> 200 (46 ms)
-payments-1   | [payments] req=f9356b1b2e68 secreto de gateway verificado con el de Vault: OK, se permite la llamada
-payments-1   | [payments] req=f9356b1b2e68 MongoDB: pago PAY-9498AA1A creado en payments.pagos para ORD-724B33B7 con el monto de orders (2800)
-payments-1   | [payments] req=f9356b1b2e68 POST /payments -> 201 (18 ms)
-payments-1   | [payments] req=82a284b84dd3 secreto de gateway verificado con el de Vault: OK, se permite la llamada
-payments-1   | [payments] req=82a284b84dd3 POST /payments/PAY-9498AA1A/simular -> 202 (22 ms)
-payments-1   | [payments] req=3948e4a1bf77 secreto de gateway verificado con el de Vault: OK, se permite la llamada
-payments-1   | [payments] req=3948e4a1bf77 MongoDB: pago PAY-0FC6AF95 creado en payments.pagos para ORD-724B33B7 con el monto de orders (2800)
-payments-1   | [payments] req=3948e4a1bf77 POST /payments -> 201 (12 ms)
-payments-1   | [payments] req=5a404330593f secreto de gateway verificado con el de Vault: OK, se permite la llamada
-payments-1   | [payments] req=5a404330593f POST /payments/PAY-0FC6AF95/simular -> 202 (51 ms)
-orders-1     | [orders] req=d34908779fad secreto de gateway verificado con el de Vault: OK, se permite la llamada
-orders-1     | [orders] req=d34908779fad GET /orders/ORD-724B33B7 -> 200 (2 ms)
-orders-1     | [orders] req=f9356b1b2e68 secreto de payments verificado con el de Vault: OK, se permite la llamada
-orders-1     | [orders] req=f9356b1b2e68 GET /internal/orders/ORD-724B33B7 -> 200 (2 ms)
-orders-1     | [orders] req=8fe9999062c6 secreto de gateway verificado con el de Vault: OK, se permite la llamada
-orders-1     | [orders] req=8fe9999062c6 GET /orders/ORD-724B33B7 -> 200 (2 ms)
-orders-1     | [orders] req=3948e4a1bf77 secreto de payments verificado con el de Vault: OK, se permite la llamada
-orders-1     | [orders] req=3948e4a1bf77 GET /internal/orders/ORD-724B33B7 -> 200 (2 ms)
-orders-1     | [orders] req=d56ce7bfb2d7 secreto de gateway verificado con el de Vault: OK, se permite la llamada
-orders-1     | [orders] req=d56ce7bfb2d7 GET /orders/ORD-724B33B7 -> 200 (3 ms)
-orders-1     | [orders] req=d57dacee907e secreto de gateway verificado con el de Vault: OK, se permite la llamada
-orders-1     | [orders] req=d57dacee907e GET /orders/ORD-724B33B7/receipt -> 200 (2 ms)
+proveedor-1       | [proveedor] req=4f64948b66d1 secreto de payments verificado con el de Vault: OK, se permite la llamada
+orders-1          | [orders] req=e3b5e9c7e1fb secreto de gateway verificado con el de Vault: OK, se permite la llamada
+payments-1        | [payments] req=4f64948b66d1 secreto de gateway verificado con el de Vault: OK, se permite la llamada
+proveedor-1       | [proveedor] req=4f64948b66d1 POST /checkout -> 200 (1 ms)
+proveedor-1       | [proveedor] req=3aa8822f6c09 secreto de payments verificado con el de Vault: OK, se permite la llamada
+orders-1          | [orders] req=e3b5e9c7e1fb GET /orders/ORD-61DE96B0 -> 200 (3 ms)
+proveedor-1       | [proveedor] req=3aa8822f6c09 POST /checkout/chk_e4c975c957dd75c0/pagar -> 200 (20 ms)
+payments-1        | [payments] req=4f64948b66d1 MongoDB: pago PAY-73D88422 creado en payments.pagos para ORD-61DE96B0 con el monto de orders (2800)
+payments-1        | [payments] req=4f64948b66d1 POST /payments -> 201 (18 ms)
+payments-1        | [payments] req=3aa8822f6c09 secreto de gateway verificado con el de Vault: OK, se permite la llamada
+orders-1          | [orders] req=4f64948b66d1 secreto de payments verificado con el de Vault: OK, se permite la llamada
+proveedor-1       | [proveedor] req=0c1c30a25f0d secreto de payments verificado con el de Vault: OK, se permite la llamada
+proveedor-1       | [proveedor] req=0c1c30a25f0d POST /checkout -> 200 (1 ms)
+proveedor-1       | [proveedor] req=ea9d4f260d46 secreto de payments verificado con el de Vault: OK, se permite la llamada
+proveedor-1       | [proveedor] req=ea9d4f260d46 POST /checkout/chk_46324dd55d4a72d7/pagar -> 200 (36 ms)
+payments-1        | [payments] req=3aa8822f6c09 POST /payments/PAY-73D88422/simular -> 202 (25 ms)
+payments-1        | [payments] req=0c1c30a25f0d secreto de gateway verificado con el de Vault: OK, se permite la llamada
+payments-1        | [payments] req=0c1c30a25f0d MongoDB: pago PAY-842C0349 creado en payments.pagos para ORD-61DE96B0 con el monto de orders (2800)
+payments-1        | [payments] req=0c1c30a25f0d POST /payments -> 201 (9 ms)
+payments-1        | [payments] req=ea9d4f260d46 secreto de gateway verificado con el de Vault: OK, se permite la llamada
+orders-1          | [orders] req=4f64948b66d1 GET /internal/orders/ORD-61DE96B0 -> 200 (2 ms)
+orders-1          | [orders] req=f57b0d5a0378 secreto de gateway verificado con el de Vault: OK, se permite la llamada
+orders-1          | [orders] req=f57b0d5a0378 GET /orders/ORD-61DE96B0 -> 200 (2 ms)
+orders-1          | [orders] req=0c1c30a25f0d secreto de payments verificado con el de Vault: OK, se permite la llamada
+orders-1          | [orders] req=0c1c30a25f0d GET /internal/orders/ORD-61DE96B0 -> 200 (1 ms)
+payments-1        | [payments] req=ea9d4f260d46 POST /payments/PAY-842C0349/simular -> 202 (40 ms)
+orders-1          | [orders] req=6270c3fa2f70 secreto de gateway verificado con el de Vault: OK, se permite la llamada
+orders-1          | [orders] req=6270c3fa2f70 GET /orders/ORD-61DE96B0 -> 200 (2 ms)
+orders-1          | [orders] req=9b82d5c53cda secreto de gateway verificado con el de Vault: OK, se permite la llamada
+orders-1          | [orders] req=9b82d5c53cda GET /orders/ORD-61DE96B0/receipt -> 200 (2 ms)
+auth-1            | [auth] req=e3b5e9c7e1fb secreto de gateway verificado con el de Vault: OK, se permite la llamada
+auth-1            | [auth] req=e3b5e9c7e1fb introspect: sesion valida en auth.sesiones, rol=cliente -> autenticado
+auth-1            | [auth] req=e3b5e9c7e1fb POST /introspect -> 200 (3 ms)
+auth-1            | [auth] req=4f64948b66d1 secreto de gateway verificado con el de Vault: OK, se permite la llamada
+auth-1            | [auth] req=4f64948b66d1 introspect: sesion valida en auth.sesiones, rol=cliente -> autenticado
+auth-1            | [auth] req=4f64948b66d1 POST /introspect -> 200 (2 ms)
+auth-1            | [auth] req=3aa8822f6c09 secreto de gateway verificado con el de Vault: OK, se permite la llamada
+auth-1            | [auth] req=3aa8822f6c09 introspect: sesion valida en auth.sesiones, rol=cliente -> autenticado
+auth-1            | [auth] req=3aa8822f6c09 POST /introspect -> 200 (2 ms)
+gateway-1         | [gateway] req=e3b5e9c7e1fb ruta S11: GET /orders/ORD-61DE96B0 -> orders (requiere sesion, origen http://localhost:8080)
+auth-1            | [auth] req=f57b0d5a0378 secreto de gateway verificado con el de Vault: OK, se permite la llamada
+gateway-1         | [gateway] req=e3b5e9c7e1fb pidiendo validacion del token al Auth Service (POST /introspect)
+gateway-1         | [gateway] req=e3b5e9c7e1fb Auth Service respondio: token valido, rol=cliente
+gateway-1         | [gateway] req=e3b5e9c7e1fb enrutando a orders GET /orders/ORD-61DE96B0 con el secreto gateway->orders leido de Vault
+auth-1            | [auth] req=f57b0d5a0378 introspect: sesion valida en auth.sesiones, rol=cliente -> autenticado
+gateway-1         | [gateway] req=e3b5e9c7e1fb orders respondio 200
+gateway-1         | [gateway] req=e3b5e9c7e1fb GET /api/v1/orders/ORD-61DE96B0 -> 200 (15 ms)
+auth-1            | [auth] req=f57b0d5a0378 POST /introspect -> 200 (2 ms)
+auth-1            | [auth] req=0c1c30a25f0d secreto de gateway verificado con el de Vault: OK, se permite la llamada
+gateway-1         | [gateway] req=4f64948b66d1 ruta S14: POST /payments -> payments (requiere sesion, origen http://localhost:8080)
+gateway-1         | [gateway] req=4f64948b66d1 pidiendo validacion del token al Auth Service (POST /introspect)
+gateway-1         | [gateway] req=4f64948b66d1 Auth Service respondio: token valido, rol=cliente
+gateway-1         | [gateway] req=4f64948b66d1 enrutando a payments POST /payments con el secreto gateway->payments leido de Vault
+gateway-1         | [gateway] req=4f64948b66d1 payments respondio 201
+auth-1            | [auth] req=0c1c30a25f0d introspect: sesion valida en auth.sesiones, rol=cliente -> autenticado
+auth-1            | [auth] req=0c1c30a25f0d POST /introspect -> 200 (2 ms)
+auth-1            | [auth] req=ea9d4f260d46 secreto de gateway verificado con el de Vault: OK, se permite la llamada
+gateway-1         | [gateway] req=4f64948b66d1 POST /api/v1/payments -> 201 (33 ms)
+auth-1            | [auth] req=ea9d4f260d46 introspect: sesion valida en auth.sesiones, rol=cliente -> autenticado
+auth-1            | [auth] req=ea9d4f260d46 POST /introspect -> 200 (2 ms)
+auth-1            | [auth] req=6270c3fa2f70 secreto de gateway verificado con el de Vault: OK, se permite la llamada
+auth-1            | [auth] req=6270c3fa2f70 introspect: sesion valida en auth.sesiones, rol=cliente -> autenticado
+gateway-1         | [gateway] req=3aa8822f6c09 ruta S16: POST /payments/PAY-73D88422/simular -> payments (requiere sesion, origen http://localhost:8080)
+auth-1            | [auth] req=6270c3fa2f70 POST /introspect -> 200 (1 ms)
+gateway-1         | [gateway] req=3aa8822f6c09 pidiendo validacion del token al Auth Service (POST /introspect)
+gateway-1         | [gateway] req=3aa8822f6c09 Auth Service respondio: token valido, rol=cliente
+gateway-1         | [gateway] req=3aa8822f6c09 enrutando a payments POST /payments/PAY-73D88422/simular con el secreto gateway->payments leido de Vault
+auth-1            | [auth] req=9b82d5c53cda secreto de gateway verificado con el de Vault: OK, se permite la llamada
+auth-1            | [auth] req=9b82d5c53cda introspect: sesion valida en auth.sesiones, rol=cliente -> autenticado
+auth-1            | [auth] req=9b82d5c53cda POST /introspect -> 200 (3 ms)
+gateway-1         | [gateway] req=3aa8822f6c09 payments respondio 202
+gateway-1         | [gateway] req=3aa8822f6c09 POST /api/v1/payments/PAY-73D88422/simular -> 202 (36 ms)
+gateway-1         | [gateway] req=f57b0d5a0378 ruta S11: GET /orders/ORD-61DE96B0 -> orders (requiere sesion, origen http://localhost:8080)
+gateway-1         | [gateway] req=f57b0d5a0378 pidiendo validacion del token al Auth Service (POST /introspect)
+gateway-1         | [gateway] req=f57b0d5a0378 Auth Service respondio: token valido, rol=cliente
+gateway-1         | [gateway] req=f57b0d5a0378 enrutando a orders GET /orders/ORD-61DE96B0 con el secreto gateway->orders leido de Vault
+gateway-1         | [gateway] req=f57b0d5a0378 orders respondio 200
+gateway-1         | [gateway] req=f57b0d5a0378 GET /api/v1/orders/ORD-61DE96B0 -> 200 (13 ms)
+gateway-1         | [gateway] req=0c1c30a25f0d ruta S14: POST /payments -> payments (requiere sesion, origen http://localhost:8080)
+gateway-1         | [gateway] req=0c1c30a25f0d pidiendo validacion del token al Auth Service (POST /introspect)
+gateway-1         | [gateway] req=0c1c30a25f0d Auth Service respondio: token valido, rol=cliente
+gateway-1         | [gateway] req=0c1c30a25f0d enrutando a payments POST /payments con el secreto gateway->payments leido de Vault
+gateway-1         | [gateway] req=0c1c30a25f0d payments respondio 201
+gateway-1         | [gateway] req=0c1c30a25f0d POST /api/v1/payments -> 201 (18 ms)
+gateway-1         | [gateway] req=ea9d4f260d46 ruta S16: POST /payments/PAY-842C0349/simular -> payments (requiere sesion, origen http://localhost:8080)
+gateway-1         | [gateway] req=ea9d4f260d46 pidiendo validacion del token al Auth Service (POST /introspect)
+gateway-1         | [gateway] req=ea9d4f260d46 Auth Service respondio: token valido, rol=cliente
+gateway-1         | [gateway] req=ea9d4f260d46 enrutando a payments POST /payments/PAY-842C0349/simular con el secreto gateway->payments leido de Vault
+gateway-1         | [gateway] req=ea9d4f260d46 payments respondio 202
+gateway-1         | [gateway] req=ea9d4f260d46 POST /api/v1/payments/PAY-842C0349/simular -> 202 (50 ms)
+gateway-1         | [gateway] req=6270c3fa2f70 ruta S11: GET /orders/ORD-61DE96B0 -> orders (requiere sesion, origen http://localhost:8080)
+gateway-1         | [gateway] req=6270c3fa2f70 pidiendo validacion del token al Auth Service (POST /introspect)
+gateway-1         | [gateway] req=6270c3fa2f70 Auth Service respondio: token valido, rol=cliente
+gateway-1         | [gateway] req=6270c3fa2f70 enrutando a orders GET /orders/ORD-61DE96B0 con el secreto gateway->orders leido de Vault
+gateway-1         | [gateway] req=6270c3fa2f70 orders respondio 200
+gateway-1         | [gateway] req=6270c3fa2f70 GET /api/v1/orders/ORD-61DE96B0 -> 200 (11 ms)
+gateway-1         | [gateway] req=9b82d5c53cda ruta S13: GET /orders/ORD-61DE96B0/receipt -> orders (requiere sesion, origen http://localhost:8080)
+gateway-1         | [gateway] req=9b82d5c53cda pidiendo validacion del token al Auth Service (POST /introspect)
+gateway-1         | [gateway] req=9b82d5c53cda Auth Service respondio: token valido, rol=cliente
+gateway-1         | [gateway] req=9b82d5c53cda enrutando a orders GET /orders/ORD-61DE96B0/receipt con el secreto gateway->orders leido de Vault
+gateway-1         | [gateway] req=9b82d5c53cda orders respondio 200
+gateway-1         | [gateway] req=9b82d5c53cda GET /api/v1/orders/ORD-61DE96B0/receipt -> 200 (12 ms)

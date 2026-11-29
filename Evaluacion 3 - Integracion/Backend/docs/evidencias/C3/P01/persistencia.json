@@ -1,7 +1,7 @@
 [
  {
   "descripcion": "Productos activos en inventory",
-  "hora": "2026-11-28T17:43:36+00:00",
+  "hora": "2026-11-28T23:38:36-03:00",
   "servicio": "inventory",
   "coleccion": "productos",
   "filtro": {

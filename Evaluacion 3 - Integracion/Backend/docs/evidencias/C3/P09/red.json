@@ -1,34 +1,34 @@
 [
  {
-  "hora": "2026-11-28T17:44:44+00:00",
+  "hora": "2026-11-28T23:39:49-03:00",
   "metodo": "GET",
-  "url": "/api/v1/orders/ORD-752AD31F",
+  "url": "/api/v1/orders/ORD-2B1DC1A8",
   "estado": 200,
-  "request_id": "b57199d95ca4",
+  "request_id": "96df9defaf26",
   "origin": "http://localhost:8080",
   "authorization": "Bearer ***",
   "cors": "http://localhost:8080",
   "solicitud": "",
-  "respuesta": "{\"id\":\"ORD-752AD31F\",\"estado\":\"PENDIENTE_PAGO\",\"tipo_entrega\":\"retiro\",\"direccion\":null,\"comuna\":null,\"lineas\":[{\"product_id\":\"latte-art\",\"nombre\":\"Latte Art\",\"precio\":3200,\"cantidad\":2},{\"product_id\":\"croissant\",\"nombre\":\"Croissant de Mantequilla\",\"precio\":2800,\"cantidad\":1}],\"total\":9200,\"creado_en\":\"2026-11-28T17:44:00+00:00\",\"pagado_en\":null}"
+  "respuesta": "{\"id\":\"ORD-2B1DC1A8\",\"estado\":\"PENDIENTE_PAGO\",\"tipo_entrega\":\"retiro\",\"direccion\":null,\"comuna\":null,\"lineas\":[{\"product_id\":\"latte-art\",\"nombre\":\"Latte Art\",\"precio\":3200,\"cantidad\":2},{\"product_id\":\"croissant\",\"nombre\":\"Croissant de Mantequilla\",\"precio\":2800,\"cantidad\":1}],\"total\":9200,\"creado_en\":\"2026-11-29T02:38:58+00:00\",\"pagado_en\":null}"
  },
  {
-  "hora": "2026-11-28T17:44:45+00:00",
+  "hora": "2026-11-28T23:39:49-03:00",
   "metodo": "POST",
   "url": "/api/v1/payments",
   "estado": 201,
-  "request_id": "e1b23538a87b",
+  "request_id": "5b2f0437d34c",
   "origin": "http://localhost:8080",
   "authorization": "Bearer ***",
   "cors": "http://localhost:8080",
-  "solicitud": "{\"order_id\":\"ORD-752AD31F\"}",
-  "respuesta": "{\"id\":\"PAY-0428FDDA\",\"order_id\":\"ORD-752AD31F\",\"estado\":\"PENDIENTE\",\"monto\":9200,\"url_pago\":\"https://sandbox.pagos.example/pagar/chk_1e15f6bd9e068182\"}"
+  "solicitud": "{\"order_id\":\"ORD-2B1DC1A8\"}",
+  "respuesta": "{\"id\":\"PAY-094BB0B0\",\"order_id\":\"ORD-2B1DC1A8\",\"estado\":\"PENDIENTE\",\"monto\":9200,\"url_pago\":\"https://sandbox.pagos.example/pagar/chk_170712f5e33d1bfb\"}"
  },
  {
-  "hora": "2026-11-28T17:44:45+00:00",
+  "hora": "2026-11-28T23:39:49-03:00",
   "metodo": "POST",
-  "url": "/api/v1/payments/PAY-0428FDDA/simular",
+  "url": "/api/v1/payments/PAY-094BB0B0/simular",
   "estado": 202,
-  "request_id": "5577611d74c0",
+  "request_id": "2f39c270013f",
   "origin": "http://localhost:8080",
   "authorization": "Bearer ***",
   "cors": "http://localhost:8080",
@@ -36,35 +36,35 @@
   "respuesta": "{\"avisos\":[{\"status\":200,\"respuesta\":{\"ok\":true,\"estado\":\"APROBADO\"}}]}"
  },
  {
-  "hora": "2026-11-28T17:44:45+00:00",
+  "hora": "2026-11-28T23:39:49-03:00",
   "metodo": "GET",
-  "url": "/api/v1/orders/ORD-752AD31F",
+  "url": "/api/v1/orders/ORD-2B1DC1A8",
   "estado": 200,
-  "request_id": "12f501b23363",
+  "request_id": "7187cbc6ef53",
   "origin": "http://localhost:8080",
   "authorization": "Bearer ***",
   "cors": "http://localhost:8080",
   "solicitud": "",
-  "respuesta": "{\"id\":\"ORD-752AD31F\",\"estado\":\"PAGADO\",\"tipo_entrega\":\"retiro\",\"direccion\":null,\"comuna\":null,\"lineas\":[{\"product_id\":\"latte-art\",\"nombre\":\"Latte Art\",\"precio\":3200,\"cantidad\":2},{\"product_id\":\"croissant\",\"nombre\":\"Croissant de Mantequilla\",\"precio\":2800,\"cantidad\":1}],\"total\":9200,\"creado_en\":\"2026-11-28T17:44:00+00:00\",\"pagado_en\":\"2026-11-28T17:44:45+00:00\"}"
+  "respuesta": "{\"id\":\"ORD-2B1DC1A8\",\"estado\":\"PAGADO\",\"tipo_entrega\":\"retiro\",\"direccion\":null,\"comuna\":null,\"lineas\":[{\"product_id\":\"latte-art\",\"nombre\":\"Latte Art\",\"precio\":3200,\"cantidad\":2},{\"product_id\":\"croissant\",\"nombre\":\"Croissant de Mantequilla\",\"precio\":2800,\"cantidad\":1}],\"total\":9200,\"creado_en\":\"2026-11-29T02:38:58+00:00\",\"pagado_en\":\"2026-11-29T02:39:49+00:00\"}"
  },
  {
-  "hora": "2026-11-28T17:44:45+00:00",
+  "hora": "2026-11-28T23:39:49-03:00",
   "metodo": "GET",
-  "url": "/api/v1/orders/ORD-752AD31F/receipt",
+  "url": "/api/v1/orders/ORD-2B1DC1A8/receipt",
   "estado": 200,
-  "request_id": "5fa46fa52b90",
+  "request_id": "aa05edcd83e7",
   "origin": "http://localhost:8080",
   "authorization": "Bearer ***",
   "cors": "http://localhost:8080",
   "solicitud": "",
-  "respuesta": "{\"folio\":\"B-000001\",\"fecha\":\"2026-11-28T17:44:45+00:00\",\"pedido\":\"ORD-752AD31F\",\"caja\":\"CAJA-WEB-01\",\"detalle\":[{\"producto\":\"Latte Art\",\"cantidad\":2,\"precio\":3200,\"total\":6400},{\"producto\":\"Croissant de Mantequilla\",\"cantidad\":1,\"precio\":2800,\"total\":2800}],\"neto\":7731,\"iva\":1469,\"total\":9200}"
+  "respuesta": "{\"folio\":\"B-000001\",\"fecha\":\"2026-11-29T02:39:49+00:00\",\"pedido\":\"ORD-2B1DC1A8\",\"caja\":\"CAJA-WEB-01\",\"detalle\":[{\"producto\":\"Latte Art\",\"cantidad\":2,\"precio\":3200,\"total\":6400},{\"producto\":\"Croissant de Mantequilla\",\"cantidad\":1,\"precio\":2800,\"total\":2800}],\"neto\":7731,\"iva\":1469,\"total\":9200}"
  },
  {
-  "hora": "2026-11-28T17:44:52+00:00",
+  "hora": "2026-11-28T23:39:56-03:00",
   "metodo": "POST",
   "url": "/api/v1/auth/login",
   "estado": 200,
-  "request_id": "2f5436bc1fb3",
+  "request_id": "329882416ee9",
   "origin": "http://localhost:8080",
   "authorization": null,
   "cors": "http://localhost:8080",
@@ -72,11 +72,11 @@
   "respuesta": "{\"access_token\":\"***\",\"token_type\":\"bearer\",\"expires_in\":900,\"rol\":\"cliente\"}"
  },
  {
-  "hora": "2026-11-28T17:44:52+00:00",
+  "hora": "2026-11-28T23:39:56-03:00",
   "metodo": "GET",
   "url": "/api/v1/clients/me",
   "estado": 200,
-  "request_id": "f373b64628c1",
+  "request_id": "2e6bc1f818e6",
   "origin": "http://localhost:8080",
   "authorization": "Bearer ***",
   "cors": "http://localhost:8080",
@@ -84,27 +84,27 @@
   "respuesta": ""
  },
  {
-  "hora": "2026-11-28T17:44:52+00:00",
+  "hora": "2026-11-28T23:39:57-03:00",
   "metodo": "GET",
-  "url": "/api/v1/orders/ORD-752AD31F",
+  "url": "/api/v1/orders/ORD-2B1DC1A8",
   "estado": 200,
-  "request_id": "1e1b207a8720",
+  "request_id": "9428619e1a7e",
   "origin": "http://localhost:8080",
   "authorization": "Bearer ***",
   "cors": "http://localhost:8080",
   "solicitud": "",
-  "respuesta": "{\"id\":\"ORD-752AD31F\",\"estado\":\"PAGADO\",\"tipo_entrega\":\"retiro\",\"direccion\":null,\"comuna\":null,\"lineas\":[{\"product_id\":\"latte-art\",\"nombre\":\"Latte Art\",\"precio\":3200,\"cantidad\":2},{\"product_id\":\"croissant\",\"nombre\":\"Croissant de Mantequilla\",\"precio\":2800,\"cantidad\":1}],\"total\":9200,\"creado_en\":\"2026-11-28T17:44:00+00:00\",\"pagado_en\":\"2026-11-28T17:44:45+00:00\"}"
+  "respuesta": "{\"id\":\"ORD-2B1DC1A8\",\"estado\":\"PAGADO\",\"tipo_entrega\":\"retiro\",\"direccion\":null,\"comuna\":null,\"lineas\":[{\"product_id\":\"latte-art\",\"nombre\":\"Latte Art\",\"precio\":3200,\"cantidad\":2},{\"product_id\":\"croissant\",\"nombre\":\"Croissant de Mantequilla\",\"precio\":2800,\"cantidad\":1}],\"total\":9200,\"creado_en\":\"2026-11-29T02:38:58+00:00\",\"pagado_en\":\"2026-11-29T02:39:49+00:00\"}"
  },
  {
-  "hora": "2026-11-28T17:44:52+00:00",
+  "hora": "2026-11-28T23:39:57-03:00",
   "metodo": "GET",
-  "url": "/api/v1/orders/ORD-752AD31F/receipt",
+  "url": "/api/v1/orders/ORD-2B1DC1A8/receipt",
   "estado": 200,
-  "request_id": "f08ff793f542",
+  "request_id": "1ee024bbd88b",
   "origin": "http://localhost:8080",
   "authorization": "Bearer ***",
   "cors": "http://localhost:8080",
   "solicitud": "",
-  "respuesta": "{\"folio\":\"B-000001\",\"fecha\":\"2026-11-28T17:44:45+00:00\",\"pedido\":\"ORD-752AD31F\",\"caja\":\"CAJA-WEB-01\",\"detalle\":[{\"producto\":\"Latte Art\",\"cantidad\":2,\"precio\":3200,\"total\":6400},{\"producto\":\"Croissant de Mantequilla\",\"cantidad\":1,\"precio\":2800,\"total\":2800}],\"neto\":7731,\"iva\":1469,\"total\":9200}"
+  "respuesta": "{\"folio\":\"B-000001\",\"fecha\":\"2026-11-29T02:39:49+00:00\",\"pedido\":\"ORD-2B1DC1A8\",\"caja\":\"CAJA-WEB-01\",\"detalle\":[{\"producto\":\"Latte Art\",\"cantidad\":2,\"precio\":3200,\"total\":6400},{\"producto\":\"Croissant de Mantequilla\",\"cantidad\":1,\"precio\":2800,\"total\":2800}],\"neto\":7731,\"iva\":1469,\"total\":9200}"
  }
 ]

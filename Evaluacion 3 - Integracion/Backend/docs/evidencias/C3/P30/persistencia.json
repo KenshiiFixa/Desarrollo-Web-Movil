@@ -1,19 +1,19 @@
 [
  {
   "descripcion": "Mensaje guardado",
-  "hora": "2026-11-28T17:47:10+00:00",
+  "hora": "2026-11-28T23:42:09-03:00",
   "servicio": "clients",
   "coleccion": "contacto",
   "filtro": {
-   "nombre": "Visita C3 28293"
+   "nombre": "Visita C3 26216"
   },
   "total": 1,
   "resultado": [
    {
-    "_id": "6b0b139cfc03c082a43a72e5",
-    "nombre": "Visita C3 28293",
+    "_id": "6b0b90feca7de85231a4e7b8",
+    "nombre": "Visita C3 26216",
     "motivo": "sugerencia",
-    "creado_en": "2026-11-28T17:47:08+00:00"
+    "creado_en": "2026-11-29T02:42:06+00:00"
    }
   ]
  }

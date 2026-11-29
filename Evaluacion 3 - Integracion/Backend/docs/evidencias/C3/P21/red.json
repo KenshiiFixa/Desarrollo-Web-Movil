@@ -1,10 +1,10 @@
 [
  {
-  "hora": "2026-11-28T17:45:55+00:00",
+  "hora": "2026-11-28T23:40:55-03:00",
   "metodo": "POST",
   "url": "/api/v1/auth/login",
   "estado": 401,
-  "request_id": "ff0c5637076c",
+  "request_id": "dd304c09ec7e",
   "origin": "http://localhost:8080",
   "authorization": null,
   "cors": "http://localhost:8080",
@@ -12,11 +12,11 @@
   "respuesta": "{\"detail\":\"Credenciales incorrectas\"}"
  },
  {
-  "hora": "2026-11-28T17:45:55+00:00",
+  "hora": "2026-11-28T23:40:56-03:00",
   "metodo": "POST",
   "url": "/api/v1/auth/login",
   "estado": 200,
-  "request_id": "2f7b82c53f50",
+  "request_id": "fcb91a25bf7f",
   "origin": "http://localhost:8080",
   "authorization": null,
   "cors": "http://localhost:8080",
@@ -24,11 +24,11 @@
   "respuesta": "{\"access_token\":\"***\",\"token_type\":\"bearer\",\"expires_in\":900,\"rol\":\"cliente\"}"
  },
  {
-  "hora": "2026-11-28T17:45:55+00:00",
+  "hora": "2026-11-28T23:40:56-03:00",
   "metodo": "GET",
   "url": "/api/v1/clients/me",
   "estado": 200,
-  "request_id": "d4d590beb190",
+  "request_id": "27486e58c135",
   "origin": "http://localhost:8080",
   "authorization": "Bearer ***",
   "cors": "http://localhost:8080",
@@ -36,11 +36,11 @@
   "respuesta": ""
  },
  {
-  "hora": "2026-11-28T17:45:55+00:00",
+  "hora": "2026-11-28T23:40:56-03:00",
   "metodo": "GET",
   "url": "/api/v1/products",
   "estado": 200,
-  "request_id": "38ad8a097681",
+  "request_id": "031585b5367f",
   "origin": "http://localhost:8080",
   "authorization": null,
   "cors": "http://localhost:8080",
@@ -48,11 +48,11 @@
   "respuesta": "[{\"id\":\"cappuccino\",\"nombre\":\"Cappuccino\",\"descripcion\":\"Espresso, leche vaporizada y una capa generosa de espuma.\",\"categoria\":\"cafe\",\"precio\":3000,\"precio_oferta\":null,\"imagen\":\"cappuccino.png\",\"disponible\":true},{\"id\":\"cheesecake-maracuya\",\"nombre\":\"Cheesecake de Maracuyá\",\"descripcion\":\"Cheesecake cremoso con cobertura de maracuyá.\",\"categoria\":\"reposteria\",\"precio\":4800,\"precio_oferta\":null,\"imagen\":\"cheesecake-maracuya.png\",\"disponible\":true},{\"id\":\"cold-brew\",\"nombre\":\"Cold Brew\",\"descripcion\":\"Café extraído en frío durante 18 horas, suave y refrescante.\",\"categoria\":\"frio\",\"precio\":3500,\"precio_oferta\":null,\"imagen\":\"cold-brew.png\",\"disponible\":true},{\"id\":\"croissant\",\"nombre\":\"Croissant de Mantequilla\",\"descripcion\":\"Hojaldrado, horneado cada mañana.\",\"categoria\":\"reposteria\",\"precio\":2800,\"precio_oferta\":null,\"imagen\":\"croissant.png\",\"disponible\":true},{\"id\":\"espresso-doble\",\"nombre\":\"Espresso Doble\",\"descripcion\":\"Doble shot de café de especialidad, intenso y de cuerpo completo.\",\"categoria\":\"cafe\",\"precio\":2500,\"precio_oferta\":null,\"imagen\":\"espresso.png\",\"disponible\":true},{\"id\":\"frappe-mocha\",\"nombre\":\"Frappé de Mocha\",\"descripcion\":\"Café helado batido con chocolate y crema.\",\"categoria\":\"frio\",\"precio\":3900,\"precio_oferta\":3400,\"imagen\":\"frappe-mocha.png\",\"disponible\":true},{\"id\":\"latte-art\",\"nombre\":\"Latte Art\",\"descripcion\":\"Espresso con leche texturizada y arte en la espuma.\",\"categoria\":\"cafe\",\"precio\":3200,\"precio_oferta\":null,\"imagen\":\"latte.png\",\"disponible\":true},{\"id\":\"tarta-frambuesa\",\"nombre\":\"Tarta de Frambuesa\",\"descripcion\":\"Base de almendras con crema pastelera y frambuesas.\",\"categoria\":\"reposteria\",\"precio\":4500,\"precio_oferta\":null,\"imagen\":\"tarta-frambuesa.png\",\"disponible\":true}]"
  },
  {
-  "hora": "2026-11-28T17:45:56+00:00",
+  "hora": "2026-11-28T23:40:56-03:00",
   "metodo": "POST",
   "url": "/api/v1/auth/logout",
   "estado": 200,
-  "request_id": "7dd164c81fa3",
+  "request_id": "bec201ff4bac",
   "origin": null,
   "authorization": null,
   "cors": "http://localhost:8080",
@@ -60,11 +60,11 @@
   "respuesta": ""
  },
  {
-  "hora": "2026-11-28T17:45:56+00:00",
+  "hora": "2026-11-28T23:40:56-03:00",
   "metodo": "GET",
   "url": "/api/v1/clients/me",
   "estado": 401,
-  "request_id": "5334a8f18a77",
+  "request_id": "c354421d6428",
   "origin": null,
   "authorization": null,
   "cors": "http://localhost:8080",

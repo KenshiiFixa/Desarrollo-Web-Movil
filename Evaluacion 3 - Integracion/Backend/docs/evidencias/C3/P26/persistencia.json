@@ -1,7 +1,7 @@
 [
  {
   "descripcion": "Pedidos en la caja web",
-  "hora": "2026-11-28T17:46:13+00:00",
+  "hora": "2026-11-28T23:41:14-03:00",
   "servicio": "orders",
   "coleccion": "pedidos",
   "filtro": {
@@ -10,19 +10,19 @@
   "total": 3,
   "resultado": [
    {
-    "_id": "ORD-752AD31F",
+    "_id": "ORD-2B1DC1A8",
     "total": 9200,
     "folio": "B-000001",
     "caja": "CAJA-WEB-01"
    },
    {
-    "_id": "ORD-724B33B7",
+    "_id": "ORD-61DE96B0",
     "total": 2800,
     "folio": "B-000002",
     "caja": "CAJA-WEB-01"
    },
    {
-    "_id": "ORD-0C911072",
+    "_id": "ORD-A3BA87EF",
     "total": 2500,
     "folio": "B-000003",
     "caja": "CAJA-WEB-01"

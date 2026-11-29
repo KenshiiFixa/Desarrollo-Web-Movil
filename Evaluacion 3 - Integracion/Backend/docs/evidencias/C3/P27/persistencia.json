@@ -1,16 +1,16 @@
 [
  {
   "descripcion": "Venta en analítica",
-  "hora": "2026-11-28T17:46:17+00:00",
+  "hora": "2026-11-28T23:41:18-03:00",
   "servicio": "analitica",
   "coleccion": "ventas",
   "filtro": {
-   "_id": "ORD-E87AB715"
+   "_id": "ORD-C5A4FCA7"
   },
   "total": 1,
   "resultado": [
    {
-    "_id": "ORD-E87AB715",
+    "_id": "ORD-C5A4FCA7",
     "total": 3500
    }
   ]

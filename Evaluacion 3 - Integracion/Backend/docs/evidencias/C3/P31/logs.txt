@@ -1,2 +1,2 @@
-inventory-1  | [inventory] req=62e19d2dfb4a llamada RECHAZADA (403): 'sin nombre' no puede llamar a este servicio
-inventory-1  | [inventory] req=0aaff9269d44 llamada RECHAZADA (403): el secreto de gateway no coincide con el guardado en Vault
+inventory-1  | [inventory] req=ecb360b09f52 llamada RECHAZADA (403): 'sin nombre' no puede llamar a este servicio
+inventory-1  | [inventory] req=c7d363de21ca llamada RECHAZADA (403): el secreto de gateway no coincide con el guardado en Vault

@@ -1,42 +1,42 @@
 [
  {
   "descripcion": "Historial del pedido",
-  "hora": "2026-11-28T17:46:10+00:00",
+  "hora": "2026-11-28T23:41:11-03:00",
   "servicio": "orders",
   "coleccion": "pedidos",
   "filtro": {
-   "_id": "ORD-752AD31F"
+   "_id": "ORD-2B1DC1A8"
   },
   "total": 1,
   "resultado": [
    {
-    "_id": "ORD-752AD31F",
+    "_id": "ORD-2B1DC1A8",
     "estado": "ENTREGADO",
     "historial": [
      {
       "estado": "PENDIENTE_PAGO",
       "por": "USR-003",
-      "en": "2026-11-28T17:44:00+00:00"
+      "en": "2026-11-29T02:38:58+00:00"
      },
      {
       "estado": "PAGADO",
       "por": "payments",
-      "en": "2026-11-28T17:44:45+00:00"
+      "en": "2026-11-29T02:39:49+00:00"
      },
      {
       "estado": "EN_PREPARACION",
       "por": "USR-002",
-      "en": "2026-11-28T17:46:09+00:00"
+      "en": "2026-11-29T02:41:10+00:00"
      },
      {
       "estado": "LISTO",
       "por": "USR-002",
-      "en": "2026-11-28T17:46:09+00:00"
+      "en": "2026-11-29T02:41:10+00:00"
      },
      {
       "estado": "ENTREGADO",
       "por": "USR-002",
-      "en": "2026-11-28T17:46:09+00:00"
+      "en": "2026-11-29T02:41:10+00:00"
      }
     ]
    }

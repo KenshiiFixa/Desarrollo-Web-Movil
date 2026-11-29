@@ -1,10 +1,10 @@
 [
  {
-  "hora": "2026-11-28T17:45:42+00:00",
+  "hora": "2026-11-28T23:40:42-03:00",
   "metodo": "GET",
   "url": "/api/v1/products",
   "estado": 200,
-  "request_id": "af49a0d4af36",
+  "request_id": "413d357dba58",
   "origin": "http://localhost:8080",
   "authorization": null,
   "cors": "http://localhost:8080",
@@ -12,23 +12,23 @@
   "respuesta": "[{\"id\":\"cappuccino\",\"nombre\":\"Cappuccino\",\"descripcion\":\"Espresso, leche vaporizada y una capa generosa de espuma.\",\"categoria\":\"cafe\",\"precio\":3000,\"precio_oferta\":null,\"imagen\":\"cappuccino.png\",\"disponible\":true},{\"id\":\"cheesecake-maracuya\",\"nombre\":\"Cheesecake de Maracuyá\",\"descripcion\":\"Cheesecake cremoso con cobertura de maracuyá.\",\"categoria\":\"reposteria\",\"precio\":4800,\"precio_oferta\":null,\"imagen\":\"cheesecake-maracuya.png\",\"disponible\":true},{\"id\":\"cold-brew\",\"nombre\":\"Cold Brew\",\"descripcion\":\"Café extraído en frío durante 18 horas, suave y refrescante.\",\"categoria\":\"frio\",\"precio\":3500,\"precio_oferta\":null,\"imagen\":\"cold-brew.png\",\"disponible\":true},{\"id\":\"croissant\",\"nombre\":\"Croissant de Mantequilla\",\"descripcion\":\"Hojaldrado, horneado cada mañana.\",\"categoria\":\"reposteria\",\"precio\":2800,\"precio_oferta\":null,\"imagen\":\"croissant.png\",\"disponible\":true},{\"id\":\"espresso-doble\",\"nombre\":\"Espresso Doble\",\"descripcion\":\"Doble shot de café de especialidad, intenso y de cuerpo completo.\",\"categoria\":\"cafe\",\"precio\":2500,\"precio_oferta\":null,\"imagen\":\"espresso.png\",\"disponible\":true},{\"id\":\"frappe-mocha\",\"nombre\":\"Frappé de Mocha\",\"descripcion\":\"Café helado batido con chocolate y crema.\",\"categoria\":\"frio\",\"precio\":3900,\"precio_oferta\":3400,\"imagen\":\"frappe-mocha.png\",\"disponible\":true},{\"id\":\"latte-art\",\"nombre\":\"Latte Art\",\"descripcion\":\"Espresso con leche texturizada y arte en la espuma.\",\"categoria\":\"cafe\",\"precio\":3200,\"precio_oferta\":null,\"imagen\":\"latte.png\",\"disponible\":true},{\"id\":\"tarta-frambuesa\",\"nombre\":\"Tarta de Frambuesa\",\"descripcion\":\"Base de almendras con crema pastelera y frambuesas.\",\"categoria\":\"reposteria\",\"precio\":4500,\"precio_oferta\":null,\"imagen\":\"tarta-frambuesa.png\",\"disponible\":true}]"
  },
  {
-  "hora": "2026-11-28T17:45:42+00:00",
+  "hora": "2026-11-28T23:40:42-03:00",
   "metodo": "POST",
   "url": "/api/v1/graphql",
   "estado": 200,
-  "request_id": "7ea15206eb38",
+  "request_id": "a39c02456292",
   "origin": "http://localhost:8080",
   "authorization": "Bearer ***",
   "cors": "http://localhost:8080",
-  "solicitud": "{\"query\":\"query($id: String!) { resumenPedido(id: $id) { id cliente { nombre telefono } } }\",\"variables\":{\"id\":\"ORD-752AD31F\"}}",
-  "respuesta": "{\"data\":{\"resumenPedido\":{\"id\":\"ORD-752AD31F\",\"cliente\":null}},\"errors\":[{\"message\":\"No autorizado para ver datos del cliente\",\"path\":[\"resumenPedido\",\"cliente\"]}]}"
+  "solicitud": "{\"query\":\"query($id: String!) { resumenPedido(id: $id) { id cliente { nombre telefono } } }\",\"variables\":{\"id\":\"ORD-2B1DC1A8\"}}",
+  "respuesta": "{\"data\":{\"resumenPedido\":{\"id\":\"ORD-2B1DC1A8\",\"cliente\":null}},\"errors\":[{\"message\":\"No autorizado para ver datos del cliente\",\"path\":[\"resumenPedido\",\"cliente\"]}]}"
  },
  {
-  "hora": "2026-11-28T17:45:42+00:00",
+  "hora": "2026-11-28T23:40:42-03:00",
   "metodo": "POST",
   "url": "/api/v1/graphql",
   "estado": 200,
-  "request_id": "c177b70efef3",
+  "request_id": "369f46e693e8",
   "origin": "http://localhost:8080",
   "authorization": "Bearer ***",
   "cors": "http://localhost:8080",
@@ -36,11 +36,11 @@
   "respuesta": "{\"data\":null,\"errors\":[{\"message\":\"Solo el dueno o el administrador pueden ver reportes\",\"path\":[\"reporteVentas\"]}]}"
  },
  {
-  "hora": "2026-11-28T17:45:42+00:00",
+  "hora": "2026-11-28T23:40:42-03:00",
   "metodo": "POST",
   "url": "/api/v1/graphql",
   "estado": 200,
-  "request_id": "ef93fe9c71c6",
+  "request_id": "cf059cdb5b9f",
   "origin": "http://localhost:8080",
   "authorization": "Bearer ***",
   "cors": "http://localhost:8080",
@@ -48,11 +48,11 @@
   "respuesta": "{\"data\":null,\"errors\":[{\"message\":\"6 aliases found. Allowed: 5\",\"path\":null}]}"
  },
  {
-  "hora": "2026-11-28T17:45:42+00:00",
+  "hora": "2026-11-28T23:40:42-03:00",
   "metodo": "POST",
   "url": "/api/v1/graphql",
   "estado": 422,
-  "request_id": "402ad49d84f2",
+  "request_id": "a9ed2a793688",
   "origin": "http://localhost:8080",
   "authorization": "Bearer ***",
   "cors": "http://localhost:8080",

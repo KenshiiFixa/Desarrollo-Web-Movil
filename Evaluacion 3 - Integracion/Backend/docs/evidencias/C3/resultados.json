@@ -3,16 +3,16 @@
   "campana": "C3",
   "nombre": "Escritorio, ejecucion 2",
   "protocolo": "1.1",
-  "inicio": "2026-11-28T17:43:33+00:00",
-  "zona_horaria": "UTC",
-  "ejecutor": "Ian Arroyo (ejecución automatizada)",
-  "sistema": "Linux 6.18.44-fc-v880",
+  "inicio": "2026-11-28T23:38:31-03:00",
+  "zona_horaria": "America/Santiago",
+  "ejecutor": "Alejandro Martinez",
+  "sistema": "Windows_NT 10.0.26200",
   "navegador": "Chromium 153.0.8010.12 (Playwright 1.63.0)",
   "viewport": "1366x768",
-  "docker": "29.9.2",
+  "docker": "29.9.3",
   "estado_inicial": "base vacía (docker compose down -v / up -d)",
   "limite_general_gateway": "600 solicitudes por minuto (login: 10 por minuto, sin cambios)",
-  "fin": "2026-11-28T17:47:15+00:00"
+  "fin": "2026-11-28T23:42:14-03:00"
  },
  "conteo": {
   "aprobada": 32
@@ -33,9 +33,9 @@
    "escenario": "éxito",
    "run": "RUN-C3-P01",
    "campana": "C3",
-   "inicio": "2026-11-28T17:43:34+00:00",
-   "fin": "2026-11-28T17:43:36+00:00",
-   "duracion_ms": 2406,
+   "inicio": "2026-11-28T23:38:31-03:00",
+   "fin": "2026-11-28T23:38:36-03:00",
+   "duracion_ms": 4756,
    "estado": "aprobada",
    "esperado": "GET https://127.0.0.1:8000/api/v1/products responde 200 con origen localhost:8080 y CORS; tarjetas = productos de la respuesta; precios iguales",
    "observado": [
@@ -93,7 +93,7 @@
     }
    ],
    "vinculacion": [
-    "X-Request-ID 15348c992974"
+    "X-Request-ID 42ce002683c0"
    ]
   },
   {
@@ -110,9 +110,9 @@
    "escenario": "fallo y recuperación",
    "run": "RUN-C3-P02",
    "campana": "C3",
-   "inicio": "2026-11-28T17:43:36+00:00",
-   "fin": "2026-11-28T17:43:55+00:00",
-   "duracion_ms": 19247,
+   "inicio": "2026-11-28T23:38:36-03:00",
+   "fin": "2026-11-28T23:38:52-03:00",
+   "duracion_ms": 15620,
    "estado": "aprobada",
    "esperado": "Con inventory detenido: respuesta 502, 0 tarjetas y mensaje 'No pudimos cargar la carta'. Despues de iniciarlo: 200 y todas las tarjetas",
    "observado": [
@@ -165,8 +165,8 @@
     }
    ],
    "vinculacion": [
-    "X-Request-ID 4050773b9b5f",
-    "X-Request-ID 4308f65dbcca"
+    "X-Request-ID 4e45db7ba168",
+    "X-Request-ID 12d13fdc810a"
    ]
   },
   {
@@ -184,9 +184,9 @@
    "escenario": "éxito",
    "run": "RUN-C3-P03",
    "campana": "C3",
-   "inicio": "2026-11-28T17:43:56+00:00",
-   "fin": "2026-11-28T17:44:06+00:00",
-   "duracion_ms": 10547,
+   "inicio": "2026-11-28T23:38:52-03:00",
+   "fin": "2026-11-28T23:39:05-03:00",
+   "duracion_ms": 12406,
    "estado": "aprobada",
    "esperado": "POST /orders 201; pedido.php muestra Pendiente de pago y total $9.200; stock Latte 38 y Croissant 39",
    "observado": [
@@ -203,7 +203,7 @@
     {
      "descripcion": "orders.pedidos: pedido de USR-003, PENDIENTE_PAGO, total 9200, retiro",
      "ok": true,
-     "detalle": "{\"_id\":\"ORD-752AD31F\",\"user_id\":\"USR-003\",\"estado\":\"PENDIENTE_PAGO\",\"tipo_entrega\":\"retiro\",\"lineas\":[{\"product_id\":\"latte-art\",\"nombre\":\"Latte Art\",\"precio\":3200,\"cantidad\":2},{\"product_id\":\"croissant\",\"nombre\":\"Croissant de Mantequilla\",\"precio\":2800,\"cantidad\":1}],\"total\":9200}"
+     "detalle": "{\"_id\":\"ORD-2B1DC1A8\",\"user_id\":\"USR-003\",\"estado\":\"PENDIENTE_PAGO\",\"tipo_entrega\":\"retiro\",\"lineas\":[{\"product_id\":\"latte-art\",\"nombre\":\"Latte Art\",\"precio\":3200,\"cantidad\":2},{\"product_id\":\"croissant\",\"nombre\":\"Croissant de Mantequilla\",\"precio\":2800,\"cantidad\":1}],\"total\":9200}"
     },
     {
      "descripcion": "Stock descontado una vez (Latte -2, Croissant -1)",
@@ -255,16 +255,17 @@
     }
    ],
    "vinculacion": [
-    "pedido ORD-752AD31F",
-    "X-Request-ID d76dd667e5a4",
-    "X-Request-ID c137bc772325",
-    "X-Request-ID d12ba6fdfc60",
-    "X-Request-ID 221ea9d90285",
-    "X-Request-ID 5dbe6068e7a9",
-    "X-Request-ID ada710241319",
-    "X-Request-ID 3fd7ec89fb67",
-    "X-Request-ID 363a4d7dfd10",
-    "X-Request-ID fcdb04478608"
+    "pedido ORD-2B1DC1A8",
+    "X-Request-ID 43b22169e778",
+    "X-Request-ID adfcd1f09440",
+    "X-Request-ID 77e28244a75f",
+    "X-Request-ID f280fb5c81d5",
+    "X-Request-ID 29e4416c66a3",
+    "X-Request-ID 8de20cdfe8cd",
+    "X-Request-ID f485b080e95b",
+    "X-Request-ID fee0e28b4921",
+    "X-Request-ID 9ef252e9168c",
+    "X-Request-ID 6a80109a5a12"
    ]
   },
   {
@@ -282,9 +283,9 @@
    "escenario": "rechazo",
    "run": "RUN-C3-P04",
    "campana": "C3",
-   "inicio": "2026-11-28T17:44:06+00:00",
-   "fin": "2026-11-28T17:44:10+00:00",
-   "duracion_ms": 3648,
+   "inicio": "2026-11-28T23:39:05-03:00",
+   "fin": "2026-11-28T23:39:10-03:00",
+   "duracion_ms": 5010,
    "estado": "aprobada",
    "esperado": "Redirige a login.php?volver=carrito.php; no se envía POST /orders; orders.pedidos sin cambios",
    "observado": [
@@ -332,7 +333,7 @@
     }
    ],
    "vinculacion": [
-    "X-Request-ID 2677ca9fe5c8"
+    "X-Request-ID d75c9579f283"
    ]
   },
   {
@@ -349,9 +350,9 @@
    "escenario": "rechazo",
    "run": "RUN-C3-P05",
    "campana": "C3",
-   "inicio": "2026-11-28T17:44:10+00:00",
-   "fin": "2026-11-28T17:44:17+00:00",
-   "duracion_ms": 6655,
+   "inicio": "2026-11-28T23:39:10-03:00",
+   "fin": "2026-11-28T23:39:18-03:00",
+   "duracion_ms": 7860,
    "estado": "aprobada",
    "esperado": "POST /orders 422; mensaje 'fuera del radio de despacho'; sin pedido nuevo; stock igual",
    "observado": [
@@ -399,8 +400,8 @@
     }
    ],
    "vinculacion": [
-    "X-Request-ID dae2ee7bed93",
-    "X-Request-ID 6b1596560d79"
+    "X-Request-ID a7bd9f3a4c12",
+    "X-Request-ID 4066b18a21b3"
    ]
   },
   {
@@ -419,9 +420,9 @@
    "escenario": "límite",
    "run": "RUN-C3-P06",
    "campana": "C3",
-   "inicio": "2026-11-28T17:44:17+00:00",
-   "fin": "2026-11-28T17:44:27+00:00",
-   "duracion_ms": 10069,
+   "inicio": "2026-11-28T23:39:19-03:00",
+   "fin": "2026-11-28T23:39:30-03:00",
+   "duracion_ms": 11292,
    "estado": "aprobada",
    "esperado": "POST /orders 409; mensaje 'No hay stock suficiente'; Cappuccino sigue con stock 1; sin pedido nuevo",
    "observado": [
@@ -479,16 +480,16 @@
     }
    ],
    "vinculacion": [
-    "X-Request-ID 91f333704985",
-    "X-Request-ID d7f516438f00",
-    "X-Request-ID ed05eb558a5f",
-    "X-Request-ID 15a1fcc5c111",
-    "X-Request-ID 45676d293170",
-    "X-Request-ID 3cc12368915a",
-    "X-Request-ID f0dbd023d714",
-    "X-Request-ID 12a1d8056c2f",
-    "X-Request-ID 1607ac4898e3",
-    "X-Request-ID b93537fa2199"
+    "X-Request-ID c5ea1af61a07",
+    "X-Request-ID f3d6cad48f3a",
+    "X-Request-ID 7419268b8d94",
+    "X-Request-ID 4e37270876ba",
+    "X-Request-ID 6768e3bdddad",
+    "X-Request-ID 1f093f8dcf5e",
+    "X-Request-ID ece2dfed23d8",
+    "X-Request-ID 323734430acb",
+    "X-Request-ID 5c54289c48d4",
+    "X-Request-ID 9c32222ecddc"
    ]
   },
   {
@@ -505,9 +506,9 @@
    "escenario": "límite",
    "run": "RUN-C3-P07",
    "campana": "C3",
-   "inicio": "2026-11-28T17:44:27+00:00",
-   "fin": "2026-11-28T17:44:33+00:00",
-   "duracion_ms": 5865,
+   "inicio": "2026-11-28T23:39:30-03:00",
+   "fin": "2026-11-28T23:39:36-03:00",
+   "duracion_ms": 6134,
    "estado": "aprobada",
    "esperado": "Primera respuesta 201 y segunda 200 con repetido=true y el mismo id; un solo documento con esa clave; stock descontado una vez",
    "observado": [
@@ -519,7 +520,7 @@
     {
      "descripcion": "Mismo id de pedido y una marcada como repetida",
      "ok": true,
-     "detalle": "ORD-899665FB / ORD-899665FB (repetido)"
+     "detalle": "ORD-621874C1 / ORD-621874C1 (repetido)"
     },
     {
      "descripcion": "Un solo documento con esa clave en orders.pedidos",
@@ -554,11 +555,11 @@
     }
    ],
    "vinculacion": [
-    "pedido ORD-899665FB",
-    "clave PRUEBA-C3-1795887869437",
-    "X-Request-ID 81cc71e9d3f1",
-    "X-Request-ID 339079a32284",
-    "X-Request-ID fe1425b9c386"
+    "pedido ORD-621874C1",
+    "clave PRUEBA-C3-1795919972428",
+    "X-Request-ID cf901462f625",
+    "X-Request-ID ac65ebf4112e",
+    "X-Request-ID 2898be007e1e"
    ]
   },
   {
@@ -575,9 +576,9 @@
    "escenario": "fallo y recuperación",
    "run": "RUN-C3-P08",
    "campana": "C3",
-   "inicio": "2026-11-28T17:44:33+00:00",
-   "fin": "2026-11-28T17:44:44+00:00",
-   "duracion_ms": 10283,
+   "inicio": "2026-11-28T23:39:37-03:00",
+   "fin": "2026-11-28T23:39:48-03:00",
+   "duracion_ms": 11324,
    "estado": "aprobada",
    "esperado": "Primer intento: 502 y mensaje de servicio no disponible, sin pedido; segundo intento: 201 y pedido creado",
    "observado": [
@@ -589,7 +590,7 @@
     {
      "descripcion": "POST /orders responde 502 tras el plazo de gRPC",
      "ok": true,
-     "detalle": "502 en 3365 ms"
+     "detalle": "502 en 3432 ms"
     },
     {
      "descripcion": "No se creó pedido",
@@ -603,7 +604,7 @@
     }
    ],
    "notas": [
-    "El primer intento tardó 3365 ms (plazo de gRPC: 3 s)"
+    "El primer intento tardó 3432 ms (plazo de gRPC: 3 s)"
    ],
    "evidencias": [
     {
@@ -638,11 +639,11 @@
     }
    ],
    "vinculacion": [
-    "pedido ORD-724B33B7",
-    "X-Request-ID f8127ba0477c",
-    "X-Request-ID 46b3bbd1b7e6",
-    "X-Request-ID 60ef4d07b369",
-    "X-Request-ID 79d7d6a13022"
+    "pedido ORD-61DE96B0",
+    "X-Request-ID 903f2678a5d9",
+    "X-Request-ID ab2e75c8f203",
+    "X-Request-ID c7dad3aa7258",
+    "X-Request-ID 7d18a9bd5551"
    ]
   },
   {
@@ -661,16 +662,16 @@
    "escenario": "éxito",
    "run": "RUN-C3-P09",
    "campana": "C3",
-   "inicio": "2026-11-28T17:44:44+00:00",
-   "fin": "2026-11-28T17:44:52+00:00",
-   "duracion_ms": 8411,
+   "inicio": "2026-11-28T23:39:48-03:00",
+   "fin": "2026-11-28T23:39:57-03:00",
+   "duracion_ms": 8215,
    "estado": "aprobada",
    "esperado": "POST /payments 201 con el monto del pedido; POST /simular 202; pedido Pagado; boleta con folio, neto, IVA y total",
    "observado": [
     {
      "descripcion": "POST /payments 201 con el monto del pedido (9200)",
      "ok": true,
-     "detalle": "{\"id\":\"PAY-0428FDDA\",\"order_id\":\"ORD-752AD31F\",\"estado\":\"PENDIENTE\",\"monto\":9200,\"url_pago\":\"https://sandbox.pagos.example/pagar/chk_1e15f6bd9e068182\"}"
+     "detalle": "{\"id\":\"PAY-094BB0B0\",\"order_id\":\"ORD-2B1DC1A8\",\"estado\":\"PENDIENTE\",\"monto\":9200,\"url_pago\":\"https://sandbox.pagos.example/pagar/chk_170712f5e33d1bfb\"}"
     },
     {
      "descripcion": "La pasarela muestra $9.200",
@@ -690,22 +691,22 @@
     {
      "descripcion": "payments.pagos: APROBADO por 9200",
      "ok": true,
-     "detalle": "[{\"_id\":\"PAY-0428FDDA\",\"monto\":9200,\"estado\":\"APROBADO\"}]"
+     "detalle": "[{\"_id\":\"PAY-094BB0B0\",\"monto\":9200,\"estado\":\"APROBADO\"}]"
     },
     {
      "descripcion": "orders.pedidos: PAGADO con el mismo folio en CAJA-WEB-01",
      "ok": true,
-     "detalle": "{\"_id\":\"ORD-752AD31F\",\"estado\":\"PAGADO\",\"folio\":\"B-000001\",\"caja\":\"CAJA-WEB-01\"}"
+     "detalle": "{\"_id\":\"ORD-2B1DC1A8\",\"estado\":\"PAGADO\",\"folio\":\"B-000001\",\"caja\":\"CAJA-WEB-01\"}"
     },
     {
      "descripcion": "notificaciones.correos: boleta enviada (simulada)",
      "ok": true,
-     "detalle": "[{\"_id\":\"ORD-752AD31F\",\"tipo\":\"boleta\",\"asunto\":\"Aroma & Cafe - Boleta B-000001\",\"estado\":\"ENVIADO_SIMULADO\"}]"
+     "detalle": "[{\"_id\":\"ORD-2B1DC1A8\",\"tipo\":\"boleta\",\"asunto\":\"Aroma & Cafe - Boleta B-000001\",\"estado\":\"ENVIADO_SIMULADO\"}]"
     },
     {
      "descripcion": "analitica.ventas: venta registrada sin datos personales",
      "ok": true,
-     "detalle": "[{\"_id\":\"ORD-752AD31F\",\"total\":9200,\"tipo_entrega\":\"retiro\"}]"
+     "detalle": "[{\"_id\":\"ORD-2B1DC1A8\",\"total\":9200,\"tipo_entrega\":\"retiro\"}]"
     },
     {
      "descripcion": "En una sesión nueva: Pagado con la misma boleta",
@@ -747,16 +748,16 @@
     }
    ],
    "vinculacion": [
-    "pedido ORD-752AD31F",
-    "X-Request-ID b57199d95ca4",
-    "X-Request-ID e1b23538a87b",
-    "X-Request-ID 5577611d74c0",
-    "X-Request-ID 12f501b23363",
-    "X-Request-ID 5fa46fa52b90",
-    "X-Request-ID 2f5436bc1fb3",
-    "X-Request-ID f373b64628c1",
-    "X-Request-ID 1e1b207a8720",
-    "X-Request-ID f08ff793f542"
+    "pedido ORD-2B1DC1A8",
+    "X-Request-ID 96df9defaf26",
+    "X-Request-ID 5b2f0437d34c",
+    "X-Request-ID 2f39c270013f",
+    "X-Request-ID 7187cbc6ef53",
+    "X-Request-ID aa05edcd83e7",
+    "X-Request-ID 329882416ee9",
+    "X-Request-ID 2e6bc1f818e6",
+    "X-Request-ID 9428619e1a7e",
+    "X-Request-ID 1ee024bbd88b"
    ]
   },
   {
@@ -773,9 +774,9 @@
    "escenario": "rechazo y recuperación",
    "run": "RUN-C3-P10",
    "campana": "C3",
-   "inicio": "2026-11-28T17:44:52+00:00",
-   "fin": "2026-11-28T17:44:57+00:00",
-   "duracion_ms": 5110,
+   "inicio": "2026-11-28T23:39:57-03:00",
+   "fin": "2026-11-28T23:40:02-03:00",
+   "duracion_ms": 5398,
    "estado": "aprobada",
    "esperado": "Primer pago RECHAZADO y pedido Pendiente de pago; segundo pago APROBADO y pedido Pagado",
    "observado": [
@@ -787,7 +788,7 @@
     {
      "descripcion": "payments.pagos: un pago RECHAZADO",
      "ok": true,
-     "detalle": "[{\"_id\":\"PAY-9498AA1A\",\"monto\":2800,\"estado\":\"RECHAZADO\"}]"
+     "detalle": "[{\"_id\":\"PAY-73D88422\",\"monto\":2800,\"estado\":\"RECHAZADO\"}]"
     },
     {
      "descripcion": "orders.pedidos sigue PENDIENTE_PAGO",
@@ -802,7 +803,7 @@
     {
      "descripcion": "payments.pagos: uno RECHAZADO y uno APROBADO",
      "ok": true,
-     "detalle": "[{\"_id\":\"PAY-9498AA1A\",\"monto\":2800,\"estado\":\"RECHAZADO\"},{\"_id\":\"PAY-0FC6AF95\",\"monto\":2800,\"estado\":\"APROBADO\"}]"
+     "detalle": "[{\"_id\":\"PAY-73D88422\",\"monto\":2800,\"estado\":\"RECHAZADO\"},{\"_id\":\"PAY-842C0349\",\"monto\":2800,\"estado\":\"APROBADO\"}]"
     }
    ],
    "notas": [],
@@ -839,15 +840,15 @@
     }
    ],
    "vinculacion": [
-    "pedido ORD-724B33B7",
-    "X-Request-ID d34908779fad",
-    "X-Request-ID f9356b1b2e68",
-    "X-Request-ID 82a284b84dd3",
-    "X-Request-ID 8fe9999062c6",
-    "X-Request-ID 3948e4a1bf77",
-    "X-Request-ID 5a404330593f",
-    "X-Request-ID d56ce7bfb2d7",
-    "X-Request-ID d57dacee907e"
+    "pedido ORD-61DE96B0",
+    "X-Request-ID e3b5e9c7e1fb",
+    "X-Request-ID 4f64948b66d1",
+    "X-Request-ID 3aa8822f6c09",
+    "X-Request-ID f57b0d5a0378",
+    "X-Request-ID 0c1c30a25f0d",
+    "X-Request-ID ea9d4f260d46",
+    "X-Request-ID 6270c3fa2f70",
+    "X-Request-ID 9b82d5c53cda"
    ]
   },
   {
@@ -864,9 +865,9 @@
    "escenario": "límite",
    "run": "RUN-C3-P11",
    "campana": "C3",
-   "inicio": "2026-11-28T17:44:58+00:00",
-   "fin": "2026-11-28T17:45:03+00:00",
-   "duracion_ms": 5127,
+   "inicio": "2026-11-28T23:40:03-03:00",
+   "fin": "2026-11-28T23:40:09-03:00",
+   "duracion_ms": 6307,
    "estado": "aprobada",
    "esperado": "Primer aviso APROBADO; segundo aviso repetido; un solo folio; una sola venta del pedido en analítica",
    "observado": [
@@ -888,7 +889,7 @@
     {
      "descripcion": "Pedido PAGADO con un solo folio",
      "ok": true,
-     "detalle": "{\"_id\":\"ORD-0C911072\",\"estado\":\"PAGADO\",\"folio\":\"B-000003\"}"
+     "detalle": "{\"_id\":\"ORD-A3BA87EF\",\"estado\":\"PAGADO\",\"folio\":\"B-000003\"}"
     }
    ],
    "notas": [],
@@ -919,14 +920,14 @@
     }
    ],
    "vinculacion": [
-    "pedido ORD-0C911072",
-    "X-Request-ID ccd66913089f",
-    "X-Request-ID cf2cf422b764",
-    "X-Request-ID 196010c52fa0",
-    "X-Request-ID 3be3b6046759",
-    "X-Request-ID d8cdf9870b9b",
-    "X-Request-ID 1207d74e5bdc",
-    "X-Request-ID 03ebed2b4967"
+    "pedido ORD-A3BA87EF",
+    "X-Request-ID 28c1e973c404",
+    "X-Request-ID 38fe4c2882c7",
+    "X-Request-ID a75381d3b9dc",
+    "X-Request-ID d35afdd8778f",
+    "X-Request-ID d25dea59c8b2",
+    "X-Request-ID 956c90381763",
+    "X-Request-ID b8953523c24d"
    ]
   },
   {
@@ -943,9 +944,9 @@
    "escenario": "éxito",
    "run": "RUN-C3-P12",
    "campana": "C3",
-   "inicio": "2026-11-28T17:45:03+00:00",
-   "fin": "2026-11-28T17:45:14+00:00",
-   "duracion_ms": 10953,
+   "inicio": "2026-11-28T23:40:09-03:00",
+   "fin": "2026-11-28T23:40:22-03:00",
+   "duracion_ms": 12295,
    "estado": "aprobada",
    "esperado": "POST /cancel 200; estado Anulado; stock de Espresso vuelve al valor anterior; historial con el motivo",
    "observado": [
@@ -972,7 +973,7 @@
     {
      "descripcion": "orders.pedidos: ANULADO con el motivo en el historial",
      "ok": true,
-     "detalle": "[{\"estado\":\"PENDIENTE_PAGO\",\"por\":\"USR-003\",\"en\":\"2026-11-28T17:45:05+00:00\"},{\"estado\":\"ANULADO\",\"por\":\"USR-003\",\"motivo\":\"Me equivoque de producto\",\"en\":\"2026-11-28T17:45:08+00:00\"}]"
+     "detalle": "[{\"estado\":\"PENDIENTE_PAGO\",\"por\":\"USR-003\",\"en\":\"2026-11-29T02:40:13+00:00\"},{\"estado\":\"ANULADO\",\"por\":\"USR-003\",\"motivo\":\"Me equivoque de producto\",\"en\":\"2026-11-29T02:40:15+00:00\"}]"
     },
     {
      "descripcion": "Un pedido pagado no muestra la opción de anular",
@@ -1008,14 +1009,14 @@
     }
    ],
    "vinculacion": [
-    "pedido ORD-D42CA98C",
-    "X-Request-ID 927effe006a5",
-    "X-Request-ID 282fafb4f16e",
-    "X-Request-ID 378b1c8a2b82",
-    "X-Request-ID f70c51bded53",
-    "X-Request-ID d03ca170aafb",
-    "X-Request-ID dba1be0eca89",
-    "X-Request-ID d169bb7b9cfb"
+    "pedido ORD-C76D160D",
+    "X-Request-ID 93ad8c4e9b61",
+    "X-Request-ID 3402057a5640",
+    "X-Request-ID 3326eb7cdf0a",
+    "X-Request-ID 7ce88dff21a6",
+    "X-Request-ID 8b2e875f9a6b",
+    "X-Request-ID d2c658f58765",
+    "X-Request-ID e31d203e32ed"
    ]
   },
   {
@@ -1032,9 +1033,9 @@
    "escenario": "éxito",
    "run": "RUN-C3-P13",
    "campana": "C3",
-   "inicio": "2026-11-28T17:45:14+00:00",
-   "fin": "2026-11-28T17:45:18+00:00",
-   "duracion_ms": 3417,
+   "inicio": "2026-11-28T23:40:22-03:00",
+   "fin": "2026-11-28T23:40:25-03:00",
+   "duracion_ms": 3354,
    "estado": "aprobada",
    "esperado": "POST /graphql 200 sin errors; un pedido por cada pedido de ana en orders.pedidos; estados y pagos iguales a los guardados",
    "observado": [
@@ -1092,7 +1093,7 @@
     }
    ],
    "vinculacion": [
-    "X-Request-ID 860b17aeac8a"
+    "X-Request-ID a8075da87f61"
    ]
   },
   {
@@ -1109,9 +1110,9 @@
    "escenario": "rechazo",
    "run": "RUN-C3-P14",
    "campana": "C3",
-   "inicio": "2026-11-28T17:45:18+00:00",
-   "fin": "2026-11-28T17:45:21+00:00",
-   "duracion_ms": 3512,
+   "inicio": "2026-11-28T23:40:26-03:00",
+   "fin": "2026-11-28T23:40:29-03:00",
+   "duracion_ms": 3547,
    "estado": "aprobada",
    "esperado": "GET /orders/{id} 404 con mensaje 'No encontramos ese pedido'; GraphQL resumenPedido = null; el pedido de ana sin cambios",
    "observado": [
@@ -1133,7 +1134,7 @@
     {
      "descripcion": "El pedido de ana no cambió",
      "ok": true,
-     "detalle": "{\"_id\":\"ORD-752AD31F\",\"user_id\":\"USR-003\",\"estado\":\"PAGADO\",\"total\":9200}"
+     "detalle": "{\"_id\":\"ORD-2B1DC1A8\",\"user_id\":\"USR-003\",\"estado\":\"PAGADO\",\"total\":9200}"
     }
    ],
    "notas": [],
@@ -1164,11 +1165,11 @@
     }
    ],
    "vinculacion": [
-    "pedido ORD-752AD31F",
-    "X-Request-ID eb9f253194fd",
-    "X-Request-ID 148dcd9a497f",
-    "X-Request-ID ddc0786d5ed7",
-    "X-Request-ID bb345e2ac977"
+    "pedido ORD-2B1DC1A8",
+    "X-Request-ID e617fd4f91d3",
+    "X-Request-ID fab822b03b97",
+    "X-Request-ID 816245444811",
+    "X-Request-ID a92463d02e5e"
    ]
   },
   {
@@ -1186,9 +1187,9 @@
    "escenario": "fallo y recuperación",
    "run": "RUN-C3-P15",
    "campana": "C3",
-   "inicio": "2026-11-28T17:45:21+00:00",
-   "fin": "2026-11-28T17:45:41+00:00",
-   "duracion_ms": 19748,
+   "inicio": "2026-11-28T23:40:29-03:00",
+   "fin": "2026-11-28T23:40:41-03:00",
+   "duracion_ms": 12064,
    "estado": "aprobada",
    "esperado": "Respuesta GraphQL con errors 'Servicio inventory no disponible'; aviso 'Información incompleta' y 'Producto (dato no disponible)'; después, sin errors",
    "observado": [
@@ -1241,8 +1242,8 @@
     }
    ],
    "vinculacion": [
-    "X-Request-ID a10d3e9539c4",
-    "X-Request-ID 027815de7314"
+    "X-Request-ID f47585949f80",
+    "X-Request-ID 5a106f6e9b43"
    ]
   },
   {
@@ -1260,16 +1261,16 @@
    "escenario": "rechazo y límite",
    "run": "RUN-C3-P16",
    "campana": "C3",
-   "inicio": "2026-11-28T17:45:41+00:00",
-   "fin": "2026-11-28T17:45:42+00:00",
-   "duracion_ms": 445,
+   "inicio": "2026-11-28T23:40:42-03:00",
+   "fin": "2026-11-28T23:40:42-03:00",
+   "duracion_ms": 418,
    "estado": "aprobada",
    "esperado": "cliente = null con error de autorización; reporteVentas con error; la consulta de 6 alias se rechaza (límite 5) y la de más de 2000 caracteres responde 422",
    "observado": [
     {
      "descripcion": "Campo cliente: null con error de autorización",
      "ok": true,
-     "detalle": "{\"data\":{\"resumenPedido\":{\"id\":\"ORD-752AD31F\",\"cliente\":null}},\"errors\":[{\"message\":\"No autorizado para ver datos del cliente\",\"path\":[\"resumenPedido\",\"cliente\"]}]}"
+     "detalle": "{\"data\":{\"resumenPedido\":{\"id\":\"ORD-2B1DC1A8\",\"cliente\":null}},\"errors\":[{\"message\":\"No autorizado para ver datos del cliente\",\"path\":[\"resumenPedido\",\"cliente\"]}]}"
     },
     {
      "descripcion": "reporteVentas para un cliente: error",
@@ -1303,11 +1304,11 @@
     }
    ],
    "vinculacion": [
-    "X-Request-ID af49a0d4af36",
-    "X-Request-ID 7ea15206eb38",
-    "X-Request-ID c177b70efef3",
-    "X-Request-ID ef93fe9c71c6",
-    "X-Request-ID 402ad49d84f2"
+    "X-Request-ID 413d357dba58",
+    "X-Request-ID a39c02456292",
+    "X-Request-ID 369f46e693e8",
+    "X-Request-ID cf059cdb5b9f",
+    "X-Request-ID a9ed2a793688"
    ]
   },
   {
@@ -1324,9 +1325,9 @@
    "escenario": "éxito",
    "run": "RUN-C3-P17",
    "campana": "C3",
-   "inicio": "2026-11-28T17:45:42+00:00",
-   "fin": "2026-11-28T17:45:45+00:00",
-   "duracion_ms": 3203,
+   "inicio": "2026-11-28T23:40:43-03:00",
+   "fin": "2026-11-28T23:40:45-03:00",
+   "duracion_ms": 2553,
    "estado": "aprobada",
    "esperado": "PUT /clients/me 200; aviso 'Tus datos quedaron guardados'; valores nuevos al recargar y en otra sesión",
    "observado": [
@@ -1343,7 +1344,7 @@
     {
      "descripcion": "clients.clientes guarda teléfono y comuna",
      "ok": true,
-     "detalle": "{\"_id\":\"USR-003\",\"telefono\":\"+56 9 5555 3123\",\"run\":null,\"comuna\":\"Maipú\"}"
+     "detalle": "{\"_id\":\"USR-003\",\"telefono\":\"+56 9 5555 3288\",\"run\":null,\"comuna\":\"Maipú\"}"
     },
     {
      "descripcion": "En una sesión nueva se ven los mismos datos",
@@ -1379,13 +1380,12 @@
     }
    ],
    "vinculacion": [
-    "X-Request-ID 13826be73add",
-    "X-Request-ID 634932e3d32d",
-    "X-Request-ID a1a6b4489f5b",
-    "X-Request-ID 755d4b5706e7",
-    "X-Request-ID a0c6d516f964",
-    "X-Request-ID d3b45d4c20fd",
-    "X-Request-ID 09a323bda166"
+    "X-Request-ID 208e03e64666",
+    "X-Request-ID c5a2fd5e4906",
+    "X-Request-ID 41f846436733",
+    "X-Request-ID 46b916c65dc0",
+    "X-Request-ID 95083885b194",
+    "X-Request-ID e0bcb19f11f4"
    ]
   },
   {
@@ -1402,9 +1402,9 @@
    "escenario": "rechazo",
    "run": "RUN-C3-P18",
    "campana": "C3",
-   "inicio": "2026-11-28T17:45:45+00:00",
-   "fin": "2026-11-28T17:45:49+00:00",
-   "duracion_ms": 3205,
+   "inicio": "2026-11-28T23:40:45-03:00",
+   "fin": "2026-11-28T23:40:49-03:00",
+   "duracion_ms": 3287,
    "estado": "aprobada",
    "esperado": "PUT /clients/me 422; mensaje 'El RUN no es válido'; ficha sin cambios",
    "observado": [
@@ -1421,7 +1421,7 @@
     {
      "descripcion": "La ficha no cambió",
      "ok": true,
-     "detalle": "{\"_id\":\"USR-003\",\"telefono\":\"+56 9 5555 3123\",\"run\":null,\"comuna\":\"Maipú\"}"
+     "detalle": "{\"_id\":\"USR-003\",\"telefono\":\"+56 9 5555 3288\",\"run\":null,\"comuna\":\"Maipú\"}"
     }
    ],
    "notas": [],
@@ -1452,8 +1452,8 @@
     }
    ],
    "vinculacion": [
-    "X-Request-ID af9cd2cd0151",
-    "X-Request-ID 64cf9c186156"
+    "X-Request-ID 38d7e45d976e",
+    "X-Request-ID 2118fa3404f7"
    ]
   },
   {
@@ -1471,9 +1471,9 @@
    "escenario": "rechazo",
    "run": "RUN-C3-P19",
    "campana": "C3",
-   "inicio": "2026-11-28T17:45:49+00:00",
-   "fin": "2026-11-28T17:45:54+00:00",
-   "duracion_ms": 4882,
+   "inicio": "2026-11-28T23:40:49-03:00",
+   "fin": "2026-11-28T23:40:54-03:00",
+   "duracion_ms": 5058,
    "estado": "aprobada",
    "esperado": "GET /clients/me 401; redirige a login.php?expirada=1 con aviso; la sesión se borra de auth.sesiones",
    "observado": [
@@ -1523,10 +1523,10 @@
     }
    ],
    "vinculacion": [
-    "X-Request-ID 97d3dddd26be",
-    "X-Request-ID 06e3464d1b2f",
-    "X-Request-ID c535a5d63aab",
-    "X-Request-ID 06292911e92e"
+    "X-Request-ID 8d7a799db9fe",
+    "X-Request-ID 7e3583d851c6",
+    "X-Request-ID 72f90f21831f",
+    "X-Request-ID 4669c3b98b8f"
    ]
   },
   {
@@ -1543,9 +1543,9 @@
    "escenario": "rechazo",
    "run": "RUN-C3-P20",
    "campana": "C3",
-   "inicio": "2026-11-28T17:45:54+00:00",
-   "fin": "2026-11-28T17:45:54+00:00",
-   "duracion_ms": 378,
+   "inicio": "2026-11-28T23:40:54-03:00",
+   "fin": "2026-11-28T23:40:55-03:00",
+   "duracion_ms": 417,
    "estado": "aprobada",
    "esperado": "Redirige a login.php; la API responde 401 'Bearer token requerido'",
    "observado": [
@@ -1582,7 +1582,7 @@
     }
    ],
    "vinculacion": [
-    "X-Request-ID 9929204f57a2"
+    "X-Request-ID 2049c6073178"
    ]
   },
   {
@@ -1600,9 +1600,9 @@
    "escenario": "rechazo y éxito",
    "run": "RUN-C3-P21",
    "campana": "C3",
-   "inicio": "2026-11-28T17:45:55+00:00",
-   "fin": "2026-11-28T17:45:56+00:00",
-   "duracion_ms": 1103,
+   "inicio": "2026-11-28T23:40:55-03:00",
+   "fin": "2026-11-28T23:40:56-03:00",
+   "duracion_ms": 823,
    "estado": "aprobada",
    "esperado": "401 'Correo o contraseña incorrectos'; 200 y 'Hola, Ana'; después del logout el token anterior recibe 401",
    "observado": [
@@ -1649,12 +1649,12 @@
     }
    ],
    "vinculacion": [
-    "X-Request-ID ff0c5637076c",
-    "X-Request-ID 2f7b82c53f50",
-    "X-Request-ID d4d590beb190",
-    "X-Request-ID 38ad8a097681",
-    "X-Request-ID 7dd164c81fa3",
-    "X-Request-ID 5334a8f18a77"
+    "X-Request-ID dd304c09ec7e",
+    "X-Request-ID fcb91a25bf7f",
+    "X-Request-ID 27486e58c135",
+    "X-Request-ID 031585b5367f",
+    "X-Request-ID bec201ff4bac",
+    "X-Request-ID c354421d6428"
    ]
   },
   {
@@ -1672,9 +1672,9 @@
    "escenario": "éxito y rechazo",
    "run": "RUN-C3-P22",
    "campana": "C3",
-   "inicio": "2026-11-28T17:45:56+00:00",
-   "fin": "2026-11-28T17:46:02+00:00",
-   "duracion_ms": 6678,
+   "inicio": "2026-11-28T23:40:56-03:00",
+   "fin": "2026-11-28T23:41:03-03:00",
+   "duracion_ms": 6832,
    "estado": "aprobada",
    "esperado": "POST /auth/register 201; login 403 antes de verificar; verify-email 200; login 200",
    "observado": [
@@ -1706,7 +1706,7 @@
     {
      "descripcion": "auth.usuarios: rol cliente y correo verificado",
      "ok": true,
-     "detalle": "{\"_id\":\"USR-53F96CE3\",\"email\":\"camila.c3.1795887956315@correo.cl\",\"rol\":\"cliente\",\"correo_verificado\":true}"
+     "detalle": "{\"_id\":\"USR-6780E354\",\"email\":\"camila.c3.1795920056672@correo.cl\",\"rol\":\"cliente\",\"correo_verificado\":true}"
     }
    ],
    "notas": [],
@@ -1743,13 +1743,13 @@
     }
    ],
    "vinculacion": [
-    "correo camila.c3.1795887956315@correo.cl",
-    "X-Request-ID 3dc694356751",
-    "X-Request-ID 19732bd202b7",
-    "X-Request-ID 19b96d8cd498",
-    "X-Request-ID 9b2fbf9b469f",
-    "X-Request-ID bdebd53695a7",
-    "X-Request-ID 88545cb97236"
+    "correo camila.c3.1795920056672@correo.cl",
+    "X-Request-ID 82558d484035",
+    "X-Request-ID dd7ac0c979c2",
+    "X-Request-ID 1004b878c3eb",
+    "X-Request-ID 24290cc66c2b",
+    "X-Request-ID e8e85c3a458f",
+    "X-Request-ID c6f2018a547b"
    ]
   },
   {
@@ -1767,9 +1767,9 @@
    "escenario": "éxito",
    "run": "RUN-C3-P23",
    "campana": "C3",
-   "inicio": "2026-11-28T17:46:03+00:00",
-   "fin": "2026-11-28T17:46:07+00:00",
-   "duracion_ms": 3992,
+   "inicio": "2026-11-28T23:41:03-03:00",
+   "fin": "2026-11-28T23:41:07-03:00",
+   "duracion_ms": 4081,
    "estado": "aprobada",
    "esperado": "PUT 200, POST 201, DELETE 204; la carta muestra la oferta, y el producto dado de baja no aparece",
    "observado": [
@@ -1833,16 +1833,16 @@
     }
    ],
    "vinculacion": [
-    "X-Request-ID 4efa878fc7ac",
-    "X-Request-ID 1104c2cc6df8",
-    "X-Request-ID 862fc604af15",
-    "X-Request-ID cfd2760fb063",
-    "X-Request-ID 00bc0fb0970d",
-    "X-Request-ID 08e753fb5967",
-    "X-Request-ID 201d87d9c7ba",
-    "X-Request-ID 8adbd0980cbf",
-    "X-Request-ID 0e9c994d1c94",
-    "X-Request-ID e0adb9a773cf"
+    "X-Request-ID 60197fcb950a",
+    "X-Request-ID 541ea37c4501",
+    "X-Request-ID 24205de84934",
+    "X-Request-ID be52121e734b",
+    "X-Request-ID 5e5d9cd69064",
+    "X-Request-ID acf2ecb7b25e",
+    "X-Request-ID 5dc92d644781",
+    "X-Request-ID 36d61eb31417",
+    "X-Request-ID b139e9734a1b",
+    "X-Request-ID 4d6cafd91bbd"
    ]
   },
   {
@@ -1861,9 +1861,9 @@
    "escenario": "rechazo",
    "run": "RUN-C3-P24",
    "campana": "C3",
-   "inicio": "2026-11-28T17:46:07+00:00",
-   "fin": "2026-11-28T17:46:08+00:00",
-   "duracion_ms": 780,
+   "inicio": "2026-11-28T23:41:08-03:00",
+   "fin": "2026-11-28T23:41:08-03:00",
+   "duracion_ms": 722,
    "estado": "aprobada",
    "esperado": "GET /admin/products 403 y GET /admin/dispatch-orders 403; aviso 'No tienes permiso'",
    "observado": [
@@ -1911,11 +1911,10 @@
     }
    ],
    "vinculacion": [
-    "X-Request-ID 2e3e1d6e3652",
-    "X-Request-ID 40af16f08da5",
-    "X-Request-ID 24b3fe2ed5b9",
-    "X-Request-ID b9b73c01067b",
-    "X-Request-ID 5d60022221e0"
+    "X-Request-ID a548c291031d",
+    "X-Request-ID ef50a57102d5",
+    "X-Request-ID c3fd31dcc464",
+    "X-Request-ID 6c8bb7ce7d49"
    ]
   },
   {
@@ -1933,16 +1932,16 @@
    "escenario": "éxito",
    "run": "RUN-C3-P25",
    "campana": "C3",
-   "inicio": "2026-11-28T17:46:08+00:00",
-   "fin": "2026-11-28T17:46:10+00:00",
-   "duracion_ms": 2421,
+   "inicio": "2026-11-28T23:41:09-03:00",
+   "fin": "2026-11-28T23:41:11-03:00",
+   "duracion_ms": 2606,
    "estado": "aprobada",
    "esperado": "Tres PUT /status 200; el pedido sale de la lista al quedar Entregado; historial en orders",
    "observado": [
     {
      "descripcion": "El pedido pagado aparece en la lista",
      "ok": true,
-     "detalle": "ORD-752AD31F, ORD-724B33B7, ORD-0C911072"
+     "detalle": "ORD-2B1DC1A8, ORD-61DE96B0, ORD-A3BA87EF"
     },
     {
      "descripcion": "En Listo (retiro) no se ofrece \"en camino\"",
@@ -1993,16 +1992,16 @@
     }
    ],
    "vinculacion": [
-    "pedido ORD-752AD31F",
-    "X-Request-ID a92c82035fe2",
-    "X-Request-ID 7f189e2ae377",
-    "X-Request-ID e9d5a9e1c5f6",
-    "X-Request-ID 2f3a1577e22a",
-    "X-Request-ID aed757bf8318",
-    "X-Request-ID e2e8ea9b4815",
-    "X-Request-ID 9320b8b60c4d",
-    "X-Request-ID 4adbe559dd08",
-    "X-Request-ID 2509b68cedff"
+    "pedido ORD-2B1DC1A8",
+    "X-Request-ID 1135d17f5610",
+    "X-Request-ID 37bf26534bdc",
+    "X-Request-ID 217e740b46ba",
+    "X-Request-ID b8217aec1f46",
+    "X-Request-ID ae0f87bcf345",
+    "X-Request-ID d073d40914bd",
+    "X-Request-ID 776c59efa8df",
+    "X-Request-ID 24099f053f7f",
+    "X-Request-ID f82ece149cae"
    ]
   },
   {
@@ -2019,16 +2018,16 @@
    "escenario": "éxito",
    "run": "RUN-C3-P26",
    "campana": "C3",
-   "inicio": "2026-11-28T17:46:10+00:00",
-   "fin": "2026-11-28T17:46:13+00:00",
-   "duracion_ms": 2134,
+   "inicio": "2026-11-28T23:41:12-03:00",
+   "fin": "2026-11-28T23:41:14-03:00",
+   "duracion_ms": 1950,
    "estado": "aprobada",
    "esperado": "GET /admin/sales 200; fila con el folio y el total del pedido de P09",
    "observado": [
     {
      "descripcion": "Fila con el folio de P09 y total $9.200",
      "ok": true,
-     "detalle": "B-000001ORD-752AD31F28-11-26, 2:44 p. m.$9.200Entregado"
+     "detalle": "B-000001ORD-2B1DC1A828-11-26, 11:39 p. m.$9.200Entregado"
     },
     {
      "descripcion": "GET /admin/sales responde 200",
@@ -2064,9 +2063,9 @@
     }
    ],
    "vinculacion": [
-    "X-Request-ID b88df893b762",
-    "X-Request-ID eac8e79b47d4",
-    "X-Request-ID c9667af1ade8"
+    "X-Request-ID 3b95f26df9d1",
+    "X-Request-ID 27bb9092419a",
+    "X-Request-ID d888e8287ed1"
    ]
   },
   {
@@ -2083,9 +2082,9 @@
    "escenario": "éxito",
    "run": "RUN-C3-P27",
    "campana": "C3",
-   "inicio": "2026-11-28T17:46:13+00:00",
-   "fin": "2026-11-28T17:46:17+00:00",
-   "duracion_ms": 4713,
+   "inicio": "2026-11-28T23:41:14-03:00",
+   "fin": "2026-11-28T23:41:18-03:00",
+   "duracion_ms": 4264,
    "estado": "aprobada",
    "esperado": "GET /admin/reports/sales 200; pedidos pagados aumenta en 1 y el total en el monto del pedido",
    "observado": [
@@ -2128,16 +2127,16 @@
     }
    ],
    "vinculacion": [
-    "pedido ORD-E87AB715",
-    "X-Request-ID 7de890475c77",
-    "X-Request-ID b04ba59f363a",
-    "X-Request-ID a91652f93258",
-    "X-Request-ID 4a8f92b91e91",
-    "X-Request-ID e40d8c61d9d8",
-    "X-Request-ID cdc05057f229",
-    "X-Request-ID e4f442fef1e2",
-    "X-Request-ID 164e37ba554a",
-    "X-Request-ID 41e294581295"
+    "pedido ORD-C5A4FCA7",
+    "X-Request-ID 8b5a41612b8c",
+    "X-Request-ID 81a20d5c44d6",
+    "X-Request-ID 5b5d3e767356",
+    "X-Request-ID 049a55891070",
+    "X-Request-ID a72dc6fe49de",
+    "X-Request-ID 6faf09517383",
+    "X-Request-ID f87750cb7b76",
+    "X-Request-ID 1a3a128909a1",
+    "X-Request-ID 505e4e151a16"
    ]
   },
   {
@@ -2155,9 +2154,9 @@
    "escenario": "fallo y recuperación",
    "run": "RUN-C3-P28",
    "campana": "C3",
-   "inicio": "2026-11-28T17:46:18+00:00",
-   "fin": "2026-11-28T17:47:04+00:00",
-   "duracion_ms": 46287,
+   "inicio": "2026-11-28T23:41:19-03:00",
+   "fin": "2026-11-28T23:42:02-03:00",
+   "duracion_ms": 43484,
    "estado": "aprobada",
    "esperado": "Pago aprobado; Reportes muestra un error mientras analítica esta detenida; después de iniciarla, el reporte incluye la venta",
    "observado": [
@@ -2174,7 +2173,7 @@
     {
      "descripcion": "orders guarda el aviso como pendiente",
      "ok": true,
-     "detalle": "{\"_id\":\"ORD-B29ED291\",\"estado\":\"PAGADO\",\"avisos_enviados\":false}"
+     "detalle": "{\"_id\":\"ORD-5F7E70E0\",\"estado\":\"PAGADO\",\"avisos_enviados\":false}"
     },
     {
      "descripcion": "Al volver analítica, la venta se registra (reintento de orders)",
@@ -2223,16 +2222,16 @@
     }
    ],
    "vinculacion": [
-    "pedido ORD-B29ED291",
-    "X-Request-ID 2bb438b71ad0",
-    "X-Request-ID bedeec8b9345",
-    "X-Request-ID c93c14f8c8e0",
-    "X-Request-ID fe1e90c2771d",
-    "X-Request-ID b149eb4759f1",
-    "X-Request-ID f0b2e930a874",
-    "X-Request-ID f435929dc823",
-    "X-Request-ID 5e729648b2d8",
-    "X-Request-ID ef45fcfa42c0"
+    "pedido ORD-5F7E70E0",
+    "X-Request-ID 5bdee209a2f3",
+    "X-Request-ID f88bd99617ac",
+    "X-Request-ID 3b97c6b4ee68",
+    "X-Request-ID a6718f8aaa02",
+    "X-Request-ID 7fa14c2410ee",
+    "X-Request-ID 19d1a56427eb",
+    "X-Request-ID e002cf4451e2",
+    "X-Request-ID d72656687cf6",
+    "X-Request-ID ec4ad9c4aedc"
    ]
   },
   {
@@ -2251,9 +2250,9 @@
    "escenario": "éxito y rechazo",
    "run": "RUN-C3-P29",
    "campana": "C3",
-   "inicio": "2026-11-28T17:47:04+00:00",
-   "fin": "2026-11-28T17:47:08+00:00",
-   "duracion_ms": 3437,
+   "inicio": "2026-11-28T23:42:02-03:00",
+   "fin": "2026-11-28T23:42:05-03:00",
+   "duracion_ms": 3088,
    "estado": "aprobada",
    "esperado": "POST /admin/users 201; PUT /role 200; PUT del propio perfil 409; POST /admin/clients 201",
    "observado": [
@@ -2270,7 +2269,7 @@
     {
      "descripcion": "auth.usuarios: funcionario con perfil despacho, admin sin cambio y cliente sin verificar",
      "ok": true,
-     "detalle": "[{\"_id\":\"USR-001\",\"email\":\"admin@aromaycafe.test\",\"rol\":\"admin\",\"correo_verificado\":true},{\"_id\":\"USR-70D2436D\",\"email\":\"cajero.c3.1795888025811@aromaycafe.test\",\"rol\":\"despacho\",\"correo_verificado\":true},{\"_id\":\"USR-9CDBF1CB\",\"email\":\"luis.c3.1795888025811@correo.cl\",\"rol\":\"cliente\",\"correo_verificado\":false}]"
+     "detalle": "[{\"_id\":\"USR-001\",\"email\":\"admin@aromaycafe.test\",\"rol\":\"admin\",\"correo_verificado\":true},{\"_id\":\"USR-EC26D9A7\",\"email\":\"cajero.c3.1795920123706@aromaycafe.test\",\"rol\":\"despacho\",\"correo_verificado\":true},{\"_id\":\"USR-11FA0BD2\",\"email\":\"luis.c3.1795920123706@correo.cl\",\"rol\":\"cliente\",\"correo_verificado\":false}]"
     }
    ],
    "notas": [],
@@ -2301,17 +2300,17 @@
     }
    ],
    "vinculacion": [
-    "X-Request-ID ab066dcb8b6b",
-    "X-Request-ID 132882e287e2",
-    "X-Request-ID 84821c5618f7",
-    "X-Request-ID 4bb5e938d5ce",
-    "X-Request-ID 2f222aaac16a",
-    "X-Request-ID 06f99d7e1304",
-    "X-Request-ID ab234896f59e",
-    "X-Request-ID c5bca5b5f80a",
-    "X-Request-ID 7566eb3b8fce",
-    "X-Request-ID d5704574f1b5",
-    "X-Request-ID d6b130909895"
+    "X-Request-ID 9ea063ac064b",
+    "X-Request-ID 47c991abd1b8",
+    "X-Request-ID c9d30a190adf",
+    "X-Request-ID 848dd74490ec",
+    "X-Request-ID de063e5da558",
+    "X-Request-ID e671ca4c3e02",
+    "X-Request-ID 4bd8a49af0c8",
+    "X-Request-ID 3a9d41b772cf",
+    "X-Request-ID b3852810de66",
+    "X-Request-ID 7cbda41b7a40",
+    "X-Request-ID 9d89c697dc22"
    ]
   },
   {
@@ -2328,9 +2327,9 @@
    "escenario": "éxito",
    "run": "RUN-C3-P30",
    "campana": "C3",
-   "inicio": "2026-11-28T17:47:08+00:00",
-   "fin": "2026-11-28T17:47:10+00:00",
-   "duracion_ms": 2257,
+   "inicio": "2026-11-28T23:42:06-03:00",
+   "fin": "2026-11-28T23:42:09-03:00",
+   "duracion_ms": 2821,
    "estado": "aprobada",
    "esperado": "POST /contact 201 y aviso de gracias; el mensaje aparece en la tabla del admin",
    "observado": [
@@ -2378,9 +2377,9 @@
     }
    ],
    "vinculacion": [
-    "X-Request-ID 50c507678b4b",
-    "X-Request-ID e3287c4c8e5a",
-    "X-Request-ID 6648b919d544"
+    "X-Request-ID 5a60f01cf041",
+    "X-Request-ID 71614852201f",
+    "X-Request-ID 162215a6679a"
    ]
   },
   {
@@ -2395,9 +2394,9 @@
    "escenario": "control de backend",
    "run": "RUN-C3-P31",
    "campana": "C3",
-   "inicio": "2026-11-28T17:47:10+00:00",
-   "fin": "2026-11-28T17:47:11+00:00",
-   "duracion_ms": 292,
+   "inicio": "2026-11-28T23:42:09-03:00",
+   "fin": "2026-11-28T23:42:09-03:00",
+   "duracion_ms": 323,
    "estado": "aprobada",
    "esperado": "403 sin secreto y 403 con secreto falso; dos lineas 'llamada RECHAZADA' en inventory",
    "observado": [
@@ -2449,9 +2448,9 @@
    "escenario": "responsivo",
    "run": "RUN-C3-P32",
    "campana": "C3",
-   "inicio": "2026-11-28T17:47:11+00:00",
-   "fin": "2026-11-28T17:47:15+00:00",
-   "duracion_ms": 4408,
+   "inicio": "2026-11-28T23:42:09-03:00",
+   "fin": "2026-11-28T23:42:14-03:00",
+   "duracion_ms": 4581,
    "estado": "aprobada",
    "esperado": "En cada página el ancho del documento no supera el del viewport",
    "observado": [
@@ -2486,7 +2485,7 @@
      "detalle": "1366 <= 1366"
     },
     {
-     "descripcion": "pedido.php?id=ORD-752AD31F: sin desborde horizontal",
+     "descripcion": "pedido.php?id=ORD-2B1DC1A8: sin desborde horizontal",
      "ok": true,
      "detalle": "1366 <= 1366"
     }
@@ -2515,13 +2514,13 @@
     }
    ],
    "vinculacion": [
-    "X-Request-ID f4e4abc11026",
-    "X-Request-ID d90d790c5e93",
-    "X-Request-ID 5520853a2bc9",
-    "X-Request-ID dc8bdf098ed3",
-    "X-Request-ID 2243361fb4a7",
-    "X-Request-ID 3bb7d9cd4f93",
-    "X-Request-ID a28badb9c2a6"
+    "X-Request-ID d2c381f19661",
+    "X-Request-ID 3c866a41e7d7",
+    "X-Request-ID a8b48cba3c85",
+    "X-Request-ID 28312d022c18",
+    "X-Request-ID c80c95c2cdf7",
+    "X-Request-ID b33c2b597667",
+    "X-Request-ID 0c6d9349382c"
    ]
   }
  ]

@@ -1,16 +1,16 @@
 [
  {
   "descripcion": "Pagos del pedido",
-  "hora": "2026-11-28T17:44:46+00:00",
+  "hora": "2026-11-28T23:39:51-03:00",
   "servicio": "payments",
   "coleccion": "pagos",
   "filtro": {
-   "order_id": "ORD-752AD31F"
+   "order_id": "ORD-2B1DC1A8"
   },
   "total": 1,
   "resultado": [
    {
-    "_id": "PAY-0428FDDA",
+    "_id": "PAY-094BB0B0",
     "monto": 9200,
     "estado": "APROBADO"
    }
@@ -18,16 +18,16 @@
  },
  {
   "descripcion": "Pedido",
-  "hora": "2026-11-28T17:44:48+00:00",
+  "hora": "2026-11-28T23:39:52-03:00",
   "servicio": "orders",
   "coleccion": "pedidos",
   "filtro": {
-   "_id": "ORD-752AD31F"
+   "_id": "ORD-2B1DC1A8"
   },
   "total": 1,
   "resultado": [
    {
-    "_id": "ORD-752AD31F",
+    "_id": "ORD-2B1DC1A8",
     "estado": "PAGADO",
     "folio": "B-000001",
     "caja": "CAJA-WEB-01"
@@ -36,16 +36,16 @@
  },
  {
   "descripcion": "Correo de boleta",
-  "hora": "2026-11-28T17:44:50+00:00",
+  "hora": "2026-11-28T23:39:55-03:00",
   "servicio": "notificaciones",
   "coleccion": "correos",
   "filtro": {
-   "_id": "ORD-752AD31F"
+   "_id": "ORD-2B1DC1A8"
   },
   "total": 1,
   "resultado": [
    {
-    "_id": "ORD-752AD31F",
+    "_id": "ORD-2B1DC1A8",
     "tipo": "boleta",
     "asunto": "Aroma & Cafe - Boleta B-000001",
     "estado": "ENVIADO_SIMULADO"
@@ -54,16 +54,16 @@
  },
  {
   "descripcion": "Venta en analítica",
-  "hora": "2026-11-28T17:44:51+00:00",
+  "hora": "2026-11-28T23:39:56-03:00",
   "servicio": "analitica",
   "coleccion": "ventas",
   "filtro": {
-   "_id": "ORD-752AD31F"
+   "_id": "ORD-2B1DC1A8"
   },
   "total": 1,
   "resultado": [
    {
-    "_id": "ORD-752AD31F",
+    "_id": "ORD-2B1DC1A8",
     "total": 9200,
     "tipo_entrega": "retiro"
    }

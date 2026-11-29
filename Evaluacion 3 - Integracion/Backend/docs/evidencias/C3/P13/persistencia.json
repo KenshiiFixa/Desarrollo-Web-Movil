@@ -1,7 +1,7 @@
 [
  {
   "descripcion": "Pedidos de USR-003",
-  "hora": "2026-11-28T17:45:16+00:00",
+  "hora": "2026-11-28T23:40:24-03:00",
   "servicio": "orders",
   "coleccion": "pedidos",
   "filtro": {
@@ -10,27 +10,27 @@
   "total": 5,
   "resultado": [
    {
-    "_id": "ORD-752AD31F",
+    "_id": "ORD-2B1DC1A8",
     "estado": "PAGADO",
     "total": 9200
    },
    {
-    "_id": "ORD-899665FB",
+    "_id": "ORD-621874C1",
     "estado": "PENDIENTE_PAGO",
     "total": 4500
    },
    {
-    "_id": "ORD-724B33B7",
+    "_id": "ORD-61DE96B0",
     "estado": "PAGADO",
     "total": 2800
    },
    {
-    "_id": "ORD-0C911072",
+    "_id": "ORD-A3BA87EF",
     "estado": "PAGADO",
     "total": 2500
    },
    {
-    "_id": "ORD-D42CA98C",
+    "_id": "ORD-C76D160D",
     "estado": "ANULADO",
     "total": 2500
    }
@@ -38,7 +38,7 @@
  },
  {
   "descripcion": "Pagos de ana",
-  "hora": "2026-11-28T17:45:18+00:00",
+  "hora": "2026-11-28T23:40:25-03:00",
   "servicio": "payments",
   "coleccion": "pagos",
   "filtro": {
@@ -47,23 +47,23 @@
   "total": 4,
   "resultado": [
    {
-    "_id": "PAY-0428FDDA",
-    "order_id": "ORD-752AD31F",
+    "_id": "PAY-094BB0B0",
+    "order_id": "ORD-2B1DC1A8",
     "estado": "APROBADO"
    },
    {
-    "_id": "PAY-9498AA1A",
-    "order_id": "ORD-724B33B7",
+    "_id": "PAY-73D88422",
+    "order_id": "ORD-61DE96B0",
     "estado": "RECHAZADO"
    },
    {
-    "_id": "PAY-0FC6AF95",
-    "order_id": "ORD-724B33B7",
+    "_id": "PAY-842C0349",
+    "order_id": "ORD-61DE96B0",
     "estado": "APROBADO"
    },
    {
-    "_id": "PAY-1D862B3B",
-    "order_id": "ORD-0C911072",
+    "_id": "PAY-BA186AC5",
+    "order_id": "ORD-A3BA87EF",
     "estado": "APROBADO"
    }
   ]

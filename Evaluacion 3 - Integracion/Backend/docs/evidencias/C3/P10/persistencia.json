@@ -1,16 +1,16 @@
 [
  {
   "descripcion": "Pagos tras el rechazo",
-  "hora": "2026-11-28T17:44:54+00:00",
+  "hora": "2026-11-28T23:39:59-03:00",
   "servicio": "payments",
   "coleccion": "pagos",
   "filtro": {
-   "order_id": "ORD-724B33B7"
+   "order_id": "ORD-61DE96B0"
   },
   "total": 1,
   "resultado": [
    {
-    "_id": "PAY-9498AA1A",
+    "_id": "PAY-73D88422",
     "monto": 2800,
     "estado": "RECHAZADO"
    }
@@ -18,37 +18,37 @@
  },
  {
   "descripcion": "Pedido tras el rechazo",
-  "hora": "2026-11-28T17:44:56+00:00",
+  "hora": "2026-11-28T23:40:01-03:00",
   "servicio": "orders",
   "coleccion": "pedidos",
   "filtro": {
-   "_id": "ORD-724B33B7"
+   "_id": "ORD-61DE96B0"
   },
   "total": 1,
   "resultado": [
    {
-    "_id": "ORD-724B33B7",
+    "_id": "ORD-61DE96B0",
     "estado": "PENDIENTE_PAGO"
    }
   ]
  },
  {
   "descripcion": "Pagos tras el segundo intento",
-  "hora": "2026-11-28T17:44:57+00:00",
+  "hora": "2026-11-28T23:40:02-03:00",
   "servicio": "payments",
   "coleccion": "pagos",
   "filtro": {
-   "order_id": "ORD-724B33B7"
+   "order_id": "ORD-61DE96B0"
   },
   "total": 2,
   "resultado": [
    {
-    "_id": "PAY-9498AA1A",
+    "_id": "PAY-73D88422",
     "monto": 2800,
     "estado": "RECHAZADO"
    },
    {
-    "_id": "PAY-0FC6AF95",
+    "_id": "PAY-842C0349",
     "monto": 2800,
     "estado": "APROBADO"
    }

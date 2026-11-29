@@ -1,10 +1,10 @@
 [
  {
-  "hora": "2026-11-28T17:45:54+00:00",
+  "hora": "2026-11-28T23:40:55-03:00",
   "metodo": "GET",
   "url": "/api/v1/clients/me",
   "estado": 401,
-  "request_id": "9929204f57a2",
+  "request_id": "2049c6073178",
   "origin": "http://localhost:8080",
   "authorization": null,
   "cors": "http://localhost:8080",

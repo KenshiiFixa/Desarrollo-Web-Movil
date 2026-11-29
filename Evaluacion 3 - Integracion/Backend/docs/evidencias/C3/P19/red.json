@@ -1,10 +1,10 @@
 [
  {
-  "hora": "2026-11-28T17:45:49+00:00",
+  "hora": "2026-11-28T23:40:49-03:00",
   "metodo": "POST",
   "url": "/api/v1/auth/login",
   "estado": 200,
-  "request_id": "97d3dddd26be",
+  "request_id": "8d7a799db9fe",
   "origin": "http://localhost:8080",
   "authorization": null,
   "cors": "http://localhost:8080",
@@ -12,11 +12,11 @@
   "respuesta": "{\"access_token\":\"***\",\"token_type\":\"bearer\",\"expires_in\":900,\"rol\":\"cliente\"}"
  },
  {
-  "hora": "2026-11-28T17:45:49+00:00",
+  "hora": "2026-11-28T23:40:49-03:00",
   "metodo": "GET",
   "url": "/api/v1/clients/me",
   "estado": 200,
-  "request_id": "06e3464d1b2f",
+  "request_id": "7e3583d851c6",
   "origin": "http://localhost:8080",
   "authorization": "Bearer ***",
   "cors": "http://localhost:8080",
@@ -24,11 +24,11 @@
   "respuesta": ""
  },
  {
-  "hora": "2026-11-28T17:45:52+00:00",
+  "hora": "2026-11-28T23:40:53-03:00",
   "metodo": "GET",
   "url": "/api/v1/products",
   "estado": 200,
-  "request_id": "c535a5d63aab",
+  "request_id": "72f90f21831f",
   "origin": "http://localhost:8080",
   "authorization": null,
   "cors": "http://localhost:8080",
@@ -36,15 +36,15 @@
   "respuesta": ""
  },
  {
-  "hora": "2026-11-28T17:45:52+00:00",
+  "hora": "2026-11-28T23:40:53-03:00",
   "metodo": "GET",
   "url": "/api/v1/clients/me",
   "estado": 401,
-  "request_id": "06292911e92e",
+  "request_id": "4669c3b98b8f",
   "origin": "http://localhost:8080",
   "authorization": "Bearer ***",
   "cors": "http://localhost:8080",
   "solicitud": "",
-  "respuesta": "{\"detail\":\"Token invalido o expirado\"}"
+  "respuesta": ""
  }
 ]

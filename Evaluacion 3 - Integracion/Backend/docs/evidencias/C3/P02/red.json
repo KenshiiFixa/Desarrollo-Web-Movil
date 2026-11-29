@@ -1,10 +1,10 @@
 [
  {
-  "hora": "2026-11-28T17:43:47+00:00",
+  "hora": "2026-11-28T23:38:44-03:00",
   "metodo": "GET",
   "url": "/api/v1/products",
   "estado": 502,
-  "request_id": "4050773b9b5f",
+  "request_id": "4e45db7ba168",
   "origin": "http://localhost:8080",
   "authorization": null,
   "cors": "http://localhost:8080",
@@ -12,11 +12,11 @@
   "respuesta": "{\"detail\":\"Backend no disponible\"}"
  },
  {
-  "hora": "2026-11-28T17:43:55+00:00",
+  "hora": "2026-11-28T23:38:52-03:00",
   "metodo": "GET",
   "url": "/api/v1/products",
   "estado": 200,
-  "request_id": "4308f65dbcca",
+  "request_id": "12d13fdc810a",
   "origin": "http://localhost:8080",
   "authorization": null,
   "cors": "http://localhost:8080",

@@ -1,10 +1,10 @@
 [
  {
-  "hora": "2026-11-28T17:46:08+00:00",
+  "hora": "2026-11-28T23:41:09-03:00",
   "metodo": "POST",
   "url": "/api/v1/auth/login",
   "estado": 200,
-  "request_id": "a92c82035fe2",
+  "request_id": "1135d17f5610",
   "origin": "http://localhost:8080",
   "authorization": null,
   "cors": "http://localhost:8080",
@@ -12,99 +12,99 @@
   "respuesta": "{\"access_token\":\"***\",\"token_type\":\"bearer\",\"expires_in\":900,\"rol\":\"despacho\"}"
  },
  {
-  "hora": "2026-11-28T17:46:08+00:00",
+  "hora": "2026-11-28T23:41:09-03:00",
   "metodo": "GET",
   "url": "/api/v1/clients/me",
   "estado": 200,
-  "request_id": "7f189e2ae377",
+  "request_id": "37bf26534bdc",
   "origin": "http://localhost:8080",
   "authorization": "Bearer ***",
   "cors": "http://localhost:8080",
   "solicitud": "",
-  "respuesta": "{\"nombre\":\"Encargado Despacho\",\"email\":\"despacho@aromaycafe.test\",\"telefono\":null,\"run\":null,\"direccion\":null,\"comuna\":null,\"provincia\":null,\"region\":null,\"fecha_nacimiento\":null,\"sexo\":null}"
+  "respuesta": ""
  },
  {
-  "hora": "2026-11-28T17:46:09+00:00",
+  "hora": "2026-11-28T23:41:09-03:00",
   "metodo": "GET",
   "url": "/api/v1/admin/dispatch-orders",
   "estado": 200,
-  "request_id": "e9d5a9e1c5f6",
+  "request_id": "217e740b46ba",
   "origin": "http://localhost:8080",
   "authorization": "Bearer ***",
   "cors": "http://localhost:8080",
   "solicitud": "",
-  "respuesta": "[{\"id\":\"ORD-752AD31F\",\"pagado_en\":\"2026-11-28T17:44:45+00:00\",\"estado\":\"PAGADO\",\"tipo_entrega\":\"retiro\",\"direccion\":null,\"comuna\":null,\"user_id\":\"USR-003\",\"productos\":[{\"nombre\":\"Latte Art\",\"cantidad\":2},{\"nombre\":\"Croissant de Mantequilla\",\"cantidad\":1}]},{\"id\":\"ORD-724B33B7\",\"pagado_en\":\"2026-11-28T17:44:56+00:00\",\"estado\":\"PAGADO\",\"tipo_entrega\":\"retiro\",\"direccion\":null,\"comuna\":null,\"user_id\":\"USR-003\",\"productos\":[{\"nombre\":\"Croissant de Mantequilla\",\"cantidad\":1}]},{\"id\":\"ORD-0C911072\",\"pagado_en\":\"2026-11-28T17:44:59+00:00\",\"estado\":\"PAGADO\",\"tipo_entrega\":\"retiro\",\"direccion\":null,\"comuna\":null,\"user_id\":\"USR-003\",\"productos\":[{\"nombre\":\"Espresso Doble\",\"cantidad\":1}]}]"
+  "respuesta": "[{\"id\":\"ORD-2B1DC1A8\",\"pagado_en\":\"2026-11-29T02:39:49+00:00\",\"estado\":\"PAGADO\",\"tipo_entrega\":\"retiro\",\"direccion\":null,\"comuna\":null,\"user_id\":\"USR-003\",\"productos\":[{\"nombre\":\"Latte Art\",\"cantidad\":2},{\"nombre\":\"Croissant de Mantequilla\",\"cantidad\":1}]},{\"id\":\"ORD-61DE96B0\",\"pagado_en\":\"2026-11-29T02:40:01+00:00\",\"estado\":\"PAGADO\",\"tipo_entrega\":\"retiro\",\"direccion\":null,\"comuna\":null,\"user_id\":\"USR-003\",\"productos\":[{\"nombre\":\"Croissant de Mantequilla\",\"cantidad\":1}]},{\"id\":\"ORD-A3BA87EF\",\"pagado_en\":\"2026-11-29T02:40:05+00:00\",\"estado\":\"PAGADO\",\"tipo_entrega\":\"retiro\",\"direccion\":null,\"comuna\":null,\"user_id\":\"USR-003\",\"productos\":[{\"nombre\":\"Espresso Doble\",\"cantidad\":1}]}]"
  },
  {
-  "hora": "2026-11-28T17:46:09+00:00",
+  "hora": "2026-11-28T23:41:10-03:00",
   "metodo": "PUT",
-  "url": "/api/v1/admin/orders/ORD-752AD31F/status",
+  "url": "/api/v1/admin/orders/ORD-2B1DC1A8/status",
   "estado": 200,
-  "request_id": "2f3a1577e22a",
+  "request_id": "b8217aec1f46",
   "origin": "http://localhost:8080",
   "authorization": "Bearer ***",
   "cors": "http://localhost:8080",
   "solicitud": "{\"estado\":\"EN_PREPARACION\"}",
-  "respuesta": "{\"id\":\"ORD-752AD31F\",\"estado\":\"EN_PREPARACION\"}"
+  "respuesta": "{\"id\":\"ORD-2B1DC1A8\",\"estado\":\"EN_PREPARACION\"}"
  },
  {
-  "hora": "2026-11-28T17:46:09+00:00",
+  "hora": "2026-11-28T23:41:10-03:00",
   "metodo": "GET",
   "url": "/api/v1/admin/dispatch-orders",
   "estado": 200,
-  "request_id": "aed757bf8318",
+  "request_id": "ae0f87bcf345",
   "origin": "http://localhost:8080",
   "authorization": "Bearer ***",
   "cors": "http://localhost:8080",
   "solicitud": "",
-  "respuesta": "[{\"id\":\"ORD-752AD31F\",\"pagado_en\":\"2026-11-28T17:44:45+00:00\",\"estado\":\"EN_PREPARACION\",\"tipo_entrega\":\"retiro\",\"direccion\":null,\"comuna\":null,\"user_id\":\"USR-003\",\"productos\":[{\"nombre\":\"Latte Art\",\"cantidad\":2},{\"nombre\":\"Croissant de Mantequilla\",\"cantidad\":1}]},{\"id\":\"ORD-724B33B7\",\"pagado_en\":\"2026-11-28T17:44:56+00:00\",\"estado\":\"PAGADO\",\"tipo_entrega\":\"retiro\",\"direccion\":null,\"comuna\":null,\"user_id\":\"USR-003\",\"productos\":[{\"nombre\":\"Croissant de Mantequilla\",\"cantidad\":1}]},{\"id\":\"ORD-0C911072\",\"pagado_en\":\"2026-11-28T17:44:59+00:00\",\"estado\":\"PAGADO\",\"tipo_entrega\":\"retiro\",\"direccion\":null,\"comuna\":null,\"user_id\":\"USR-003\",\"productos\":[{\"nombre\":\"Espresso Doble\",\"cantidad\":1}]}]"
+  "respuesta": "[{\"id\":\"ORD-2B1DC1A8\",\"pagado_en\":\"2026-11-29T02:39:49+00:00\",\"estado\":\"EN_PREPARACION\",\"tipo_entrega\":\"retiro\",\"direccion\":null,\"comuna\":null,\"user_id\":\"USR-003\",\"productos\":[{\"nombre\":\"Latte Art\",\"cantidad\":2},{\"nombre\":\"Croissant de Mantequilla\",\"cantidad\":1}]},{\"id\":\"ORD-61DE96B0\",\"pagado_en\":\"2026-11-29T02:40:01+00:00\",\"estado\":\"PAGADO\",\"tipo_entrega\":\"retiro\",\"direccion\":null,\"comuna\":null,\"user_id\":\"USR-003\",\"productos\":[{\"nombre\":\"Croissant de Mantequilla\",\"cantidad\":1}]},{\"id\":\"ORD-A3BA87EF\",\"pagado_en\":\"2026-11-29T02:40:05+00:00\",\"estado\":\"PAGADO\",\"tipo_entrega\":\"retiro\",\"direccion\":null,\"comuna\":null,\"user_id\":\"USR-003\",\"productos\":[{\"nombre\":\"Espresso Doble\",\"cantidad\":1}]}]"
  },
  {
-  "hora": "2026-11-28T17:46:09+00:00",
+  "hora": "2026-11-28T23:41:10-03:00",
   "metodo": "PUT",
-  "url": "/api/v1/admin/orders/ORD-752AD31F/status",
+  "url": "/api/v1/admin/orders/ORD-2B1DC1A8/status",
   "estado": 200,
-  "request_id": "e2e8ea9b4815",
+  "request_id": "d073d40914bd",
   "origin": "http://localhost:8080",
   "authorization": "Bearer ***",
   "cors": "http://localhost:8080",
   "solicitud": "{\"estado\":\"LISTO\"}",
-  "respuesta": "{\"id\":\"ORD-752AD31F\",\"estado\":\"LISTO\"}"
+  "respuesta": "{\"id\":\"ORD-2B1DC1A8\",\"estado\":\"LISTO\"}"
  },
  {
-  "hora": "2026-11-28T17:46:09+00:00",
+  "hora": "2026-11-28T23:41:10-03:00",
   "metodo": "GET",
   "url": "/api/v1/admin/dispatch-orders",
   "estado": 200,
-  "request_id": "9320b8b60c4d",
+  "request_id": "776c59efa8df",
   "origin": "http://localhost:8080",
   "authorization": "Bearer ***",
   "cors": "http://localhost:8080",
   "solicitud": "",
-  "respuesta": "[{\"id\":\"ORD-752AD31F\",\"pagado_en\":\"2026-11-28T17:44:45+00:00\",\"estado\":\"LISTO\",\"tipo_entrega\":\"retiro\",\"direccion\":null,\"comuna\":null,\"user_id\":\"USR-003\",\"productos\":[{\"nombre\":\"Latte Art\",\"cantidad\":2},{\"nombre\":\"Croissant de Mantequilla\",\"cantidad\":1}]},{\"id\":\"ORD-724B33B7\",\"pagado_en\":\"2026-11-28T17:44:56+00:00\",\"estado\":\"PAGADO\",\"tipo_entrega\":\"retiro\",\"direccion\":null,\"comuna\":null,\"user_id\":\"USR-003\",\"productos\":[{\"nombre\":\"Croissant de Mantequilla\",\"cantidad\":1}]},{\"id\":\"ORD-0C911072\",\"pagado_en\":\"2026-11-28T17:44:59+00:00\",\"estado\":\"PAGADO\",\"tipo_entrega\":\"retiro\",\"direccion\":null,\"comuna\":null,\"user_id\":\"USR-003\",\"productos\":[{\"nombre\":\"Espresso Doble\",\"cantidad\":1}]}]"
+  "respuesta": "[{\"id\":\"ORD-2B1DC1A8\",\"pagado_en\":\"2026-11-29T02:39:49+00:00\",\"estado\":\"LISTO\",\"tipo_entrega\":\"retiro\",\"direccion\":null,\"comuna\":null,\"user_id\":\"USR-003\",\"productos\":[{\"nombre\":\"Latte Art\",\"cantidad\":2},{\"nombre\":\"Croissant de Mantequilla\",\"cantidad\":1}]},{\"id\":\"ORD-61DE96B0\",\"pagado_en\":\"2026-11-29T02:40:01+00:00\",\"estado\":\"PAGADO\",\"tipo_entrega\":\"retiro\",\"direccion\":null,\"comuna\":null,\"user_id\":\"USR-003\",\"productos\":[{\"nombre\":\"Croissant de Mantequilla\",\"cantidad\":1}]},{\"id\":\"ORD-A3BA87EF\",\"pagado_en\":\"2026-11-29T02:40:05+00:00\",\"estado\":\"PAGADO\",\"tipo_entrega\":\"retiro\",\"direccion\":null,\"comuna\":null,\"user_id\":\"USR-003\",\"productos\":[{\"nombre\":\"Espresso Doble\",\"cantidad\":1}]}]"
  },
  {
-  "hora": "2026-11-28T17:46:09+00:00",
+  "hora": "2026-11-28T23:41:10-03:00",
   "metodo": "PUT",
-  "url": "/api/v1/admin/orders/ORD-752AD31F/status",
+  "url": "/api/v1/admin/orders/ORD-2B1DC1A8/status",
   "estado": 200,
-  "request_id": "4adbe559dd08",
+  "request_id": "24099f053f7f",
   "origin": "http://localhost:8080",
   "authorization": "Bearer ***",
   "cors": "http://localhost:8080",
   "solicitud": "{\"estado\":\"ENTREGADO\"}",
-  "respuesta": "{\"id\":\"ORD-752AD31F\",\"estado\":\"ENTREGADO\"}"
+  "respuesta": "{\"id\":\"ORD-2B1DC1A8\",\"estado\":\"ENTREGADO\"}"
  },
  {
-  "hora": "2026-11-28T17:46:09+00:00",
+  "hora": "2026-11-28T23:41:10-03:00",
   "metodo": "GET",
   "url": "/api/v1/admin/dispatch-orders",
   "estado": 200,
-  "request_id": "2509b68cedff",
+  "request_id": "f82ece149cae",
   "origin": "http://localhost:8080",
   "authorization": "Bearer ***",
   "cors": "http://localhost:8080",
   "solicitud": "",
-  "respuesta": "[{\"id\":\"ORD-724B33B7\",\"pagado_en\":\"2026-11-28T17:44:56+00:00\",\"estado\":\"PAGADO\",\"tipo_entrega\":\"retiro\",\"direccion\":null,\"comuna\":null,\"user_id\":\"USR-003\",\"productos\":[{\"nombre\":\"Croissant de Mantequilla\",\"cantidad\":1}]},{\"id\":\"ORD-0C911072\",\"pagado_en\":\"2026-11-28T17:44:59+00:00\",\"estado\":\"PAGADO\",\"tipo_entrega\":\"retiro\",\"direccion\":null,\"comuna\":null,\"user_id\":\"USR-003\",\"productos\":[{\"nombre\":\"Espresso Doble\",\"cantidad\":1}]}]"
+  "respuesta": "[{\"id\":\"ORD-61DE96B0\",\"pagado_en\":\"2026-11-29T02:40:01+00:00\",\"estado\":\"PAGADO\",\"tipo_entrega\":\"retiro\",\"direccion\":null,\"comuna\":null,\"user_id\":\"USR-003\",\"productos\":[{\"nombre\":\"Croissant de Mantequilla\",\"cantidad\":1}]},{\"id\":\"ORD-A3BA87EF\",\"pagado_en\":\"2026-11-29T02:40:05+00:00\",\"estado\":\"PAGADO\",\"tipo_entrega\":\"retiro\",\"direccion\":null,\"comuna\":null,\"user_id\":\"USR-003\",\"productos\":[{\"nombre\":\"Espresso Doble\",\"cantidad\":1}]}]"
  }
 ]
