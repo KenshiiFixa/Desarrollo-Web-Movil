@@ -35,6 +35,7 @@ un commit. Las subidas al repositorio del curso, con su commit, están al final.
 | 2026-11-22 | `612e654` | Actualizacion - Avance 1 | Limpieza de comentarios |
 | 2026-11-28 | `359230f` | Avance - Solemne 3 | Incrementos I4–I7, protocolo, campañas C1–C4 y expediente |
 | 2026-11-28 | (esta subida) | Actualizacion - Solemne 3 | Bitácora, incidencias e informe con incrementos identificados por fecha |
+| 2026-11-28 | `1e15364` | Campaña C3 ejecutada en Windows | Campaña C3 repetida por Alejandro Martínez en Windows; registro de ejecuciones y evidencias actualizados |
 
 ## Contratos
 

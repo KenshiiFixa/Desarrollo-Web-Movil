@@ -67,12 +67,12 @@ El diagrama actualizado del recorrido de las solicitudes y del despliegue está 
 | Despliegue | Docker Compose (`Backend/docker-compose.yml`): frontend, gateway, 9 servicios, Vault, MongoDB y 2 contenedores de preparación |
 | Imágenes | `aroma-cafe-backend:3.0` (python:3.12-slim), `php:8.3-cli-alpine`, `hashicorp/vault:1.15`, `mongo:7` |
 | Dependencias de Python | `Backend/requirements.txt` con versiones fijas (FastAPI 0.162.0, uvicorn 0.54.0, httpx 0.28.1, pydantic 2.13.5, pymongo 4.19.0, argon2-cffi 25.1.0, strawberry-graphql 0.340.0, grpcio 1.85.1, cryptography 50.0.2) |
-| Pruebas | Node.js 22 y Playwright 1.63.0 (`Backend/pruebas/package.json`); Chromium 153 |
+| Pruebas | Node.js 22 (Linux) y 26.13 (C3 en Windows), Playwright 1.63.0 (`Backend/pruebas/package.json`); Chromium 153 |
 | Configuración sin secretos | `Backend/.env.example` (se copia como `.env` y se cambian los valores; `.env` no se sube) |
 | Migraciones | No hay: cada servicio crea sus índices y datos ficticios al partir si su base está vacía |
 | Datos ficticios | 8 productos con stock 40 y 6 cuentas (`ana@` y `pedro@` como clientes, más `dueno@`, `admin@`, `despacho@` y `cajero@`, todas `@aromaycafe.test`) con la clave `SEED_PASSWORD` del `.env` |
 | Certificados | CA local generada por el contenedor `certificados` en `Backend/certs/` (el navegador debe confiar en `ca.crt`) |
-| Ejecución de las campañas | Entorno Linux de desarrollo con Docker 29.9.2, zona horaria UTC |
+| Ejecución de las campañas | C1, C2 y C4: entorno Linux de desarrollo con Docker 29.9.2, zona horaria UTC. C3: Windows con Docker Desktop 29.9.3, zona horaria America/Santiago, ejecutada por Alejandro Martínez |
 
 ## Instrucciones de inicio
 

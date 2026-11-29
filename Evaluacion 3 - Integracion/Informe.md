@@ -91,7 +91,7 @@ en 4 campañas independientes. Cada campaña partió de la base vacía:
 |---|---|---|
 | C1 | Escritorio 1366×768 | 32/32 aprobadas |
 | C2 | Móvil emulado Pixel 7 (412×839) | 32/32 aprobadas |
-| C3 | Escritorio 1366×768 | 32/32 aprobadas |
+| C3 | Escritorio 1366×768 (Windows) | 32/32 aprobadas |
 | C4 | Móvil emulado Pixel 7 (412×839) | 32/32 aprobadas |
 
 Cada ejecución (RUN) guarda la red con los `X-Request-ID`, las capturas, los logs de cada contenedor con esos ids y la inspección de MongoDB, con
@@ -177,7 +177,7 @@ pago y el correo son simulados, y no se midieron rendimiento ni disponibilidad.
 | Dobles de prueba | Proveedor de pagos y correo simulados | R08 y R11 quedan parciales; R02 se concluye sobre el contrato simulado |
 | Entorno local | Todo en un equipo con Docker; Vault en modo desarrollo | No se concluye sobre red real ni disponibilidad |
 | Observador que implementó el flujo | El mismo equipo escribió el código y las pruebas | Mitigado con criterios fijados antes y verificación en la base de datos, no solo en la pantalla |
-| Entorno de ejecución de las campañas | Las campañas C1–C4 se ejecutaron en Linux con Docker (zona horaria UTC); no se repitieron en Windows | Los resultados corresponden a ese entorno; el procedimiento para repetirlas está en [cómo reproducir](#11-cómo-reproducir) |
+| Entorno de ejecución de las campañas | C1, C2 y C4 se ejecutaron en Linux con Docker (zona horaria UTC); C3 se ejecutó en Windows con Docker Desktop (zona horaria America/Santiago) | Los resultados de C1, C2 y C4 corresponden a Linux y los de C3 a Windows; el procedimiento para repetirlas está en [cómo reproducir](#11-cómo-reproducir) |
 | Límite del gateway subido durante las campañas | El límite general pasó de 120 a 600 solicitudes por minuto, porque el navegador de prueba sale de una sola IP; el de login no cambió | El límite general no se probó dentro de las campañas (sí en la Unidad 2) |
 | Certificado aceptado por la prueba | El navegador automático usa `ignoreHTTPSErrors`; una persona lo acepta una vez | No cambia la validación de TLS entre servicios |
 
